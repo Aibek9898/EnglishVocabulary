@@ -1,0 +1,1079 @@
+{
+  "id": "course-202612031200-lesson-3-december",
+  "title": "Lesson — 3 December",
+  "description": "Your words for 3 December: persuading people (coax, entice, win over), feelings nouns, character words and people who change the world.",
+  "course": true,
+  "items": [
+    {
+      "term": "no matter",
+      "ipa": "nəʊ ˈmætə",
+      "type": "phrase",
+      "translation": "неважно, несмотря на",
+      "definition": "it doesn't change anything; used before what/how/who etc. to say that something is true in every case",
+      "example": "[No matter] how hard I try, I can't wake up before seven.",
+      "exampleRu": "Как бы я ни старался, не могу проснуться раньше семи.",
+      "collocations": [
+        "no matter what",
+        "no matter how hard",
+        "no matter where you go",
+        "no matter who calls"
+      ],
+      "pattern": "no matter what/how/where/who + clause",
+      "trap": "Use 'no matter how/what…', not 'not matter' or 'no matter of'. «Несмотря ни на что» = 'no matter what'.",
+      "wrong": [
+        "not matter",
+        "no mind"
+      ],
+      "tags": [
+        "linking",
+        "contrast"
+      ],
+      "accepted": [
+        "no matter",
+        "no matter what",
+        "no matter how"
+      ]
+    },
+    {
+      "term": "persuade",
+      "ipa": "pəˈsweɪd",
+      "type": "word",
+      "translation": "убеждать, уговаривать",
+      "definition": "to make someone agree to do something by giving them good reasons",
+      "example": "My sister finally [persuaded] me to join the gym with her.",
+      "exampleRu": "Сестра наконец уговорила меня ходить с ней в спортзал.",
+      "collocations": [
+        "persuade sb to do sth",
+        "persuade sb that…",
+        "try to persuade",
+        "be easily persuaded"
+      ],
+      "pattern": "persuade sb to do sth · persuade sb that…",
+      "trap": "persuade sb TO do sth (not 'persuade sb do' or 'persuade sb for doing'). 'Convince' is more about belief; 'persuade' is about action.",
+      "wrong": [
+        "convinced",
+        "pushed"
+      ],
+      "tags": [
+        "persuasion",
+        "verbs"
+      ],
+      "accepted": [
+        "persuade",
+        "persuaded",
+        "persuades",
+        "persuading"
+      ]
+    },
+    {
+      "term": "amusement",
+      "ipa": "əˈmjuːzmənt",
+      "type": "word",
+      "translation": "веселье, забава, развлечение",
+      "definition": "the feeling you have when something is funny; also an activity that entertains you",
+      "example": "To everyone's [amusement], the dog ran off with the birthday cake.",
+      "exampleRu": "Ко всеобщему веселью, собака убежала с праздничным тортом.",
+      "collocations": [
+        "to sb's amusement",
+        "in amusement",
+        "an amusement park",
+        "for your own amusement"
+      ],
+      "pattern": "to sb's amusement · smile/laugh in amusement",
+      "trap": "'Amusement park', not 'amusing park' or 'entertainment park'.",
+      "wrong": [
+        "amusing",
+        "fun"
+      ],
+      "tags": [
+        "emotions",
+        "nouns"
+      ]
+    },
+    {
+      "term": "anxiety",
+      "ipa": "æŋˈzaɪəti",
+      "type": "word",
+      "translation": "тревога, беспокойство",
+      "definition": "a feeling of worry and nervousness about what might happen",
+      "example": "Speaking in public causes me a lot of [anxiety].",
+      "exampleRu": "Выступления на публике вызывают у меня сильную тревогу.",
+      "collocations": [
+        "feel anxiety",
+        "cause anxiety",
+        "anxiety about sth",
+        "reduce anxiety",
+        "social anxiety"
+      ],
+      "pattern": "anxiety about/over sth · cause/feel anxiety",
+      "trap": "Uncountable: 'a lot of anxiety', not 'many anxieties'. The adjective is 'anxious'.",
+      "wrong": [
+        "anxious",
+        "nervous"
+      ],
+      "tags": [
+        "emotions",
+        "nouns"
+      ]
+    },
+    {
+      "term": "desperation",
+      "ipa": "ˌdespəˈreɪʃn",
+      "type": "word",
+      "translation": "отчаяние",
+      "definition": "the feeling of being ready to do anything because a situation is so bad",
+      "example": "In [desperation], he called his ex-boss and asked for his old job back.",
+      "exampleRu": "В отчаянии он позвонил бывшему начальнику и попросился обратно.",
+      "collocations": [
+        "in desperation",
+        "an act of desperation",
+        "a sense of desperation",
+        "out of desperation"
+      ],
+      "pattern": "in/out of desperation · an act of desperation",
+      "trap": "'In desperation', not 'in despair of' or 'with desperate'. The adjective is 'desperate'.",
+      "wrong": [
+        "desperate",
+        "despair"
+      ],
+      "tags": [
+        "emotions",
+        "nouns"
+      ]
+    },
+    {
+      "term": "fear",
+      "ipa": "fɪə",
+      "type": "word",
+      "translation": "страх, опасение",
+      "definition": "the unpleasant feeling you have when you think something bad or dangerous will happen",
+      "example": "Her [fear] of flying stopped her from travelling for years.",
+      "exampleRu": "Её страх перед полётами годами мешал ей путешествовать.",
+      "collocations": [
+        "fear of sth",
+        "in fear",
+        "for fear of",
+        "face your fears",
+        "a fear of heights"
+      ],
+      "pattern": "fear of sth/doing sth · for fear of + -ing",
+      "trap": "'Fear OF sth', not 'fear from' or 'fear before' (Russian «страх перед»).",
+      "wrong": [
+        "scare",
+        "fright of"
+      ],
+      "tags": [
+        "emotions",
+        "nouns"
+      ]
+    },
+    {
+      "term": "pride",
+      "ipa": "praɪd",
+      "type": "word",
+      "translation": "гордость",
+      "definition": "a feeling of pleasure because of something good you or people close to you have done",
+      "example": "She looked at her daughter's diploma with [pride].",
+      "exampleRu": "Она с гордостью смотрела на диплом дочери.",
+      "collocations": [
+        "with pride",
+        "take pride in sth",
+        "sb's pride and joy",
+        "swallow your pride"
+      ],
+      "pattern": "take pride in sth · with pride",
+      "trap": "'Take pride IN sth', not 'take pride of'. The adjective is 'proud OF'.",
+      "wrong": [
+        "proud",
+        "proudness"
+      ],
+      "tags": [
+        "emotions",
+        "nouns"
+      ]
+    },
+    {
+      "term": "fed up",
+      "ipa": "ˌfed ˈʌp",
+      "type": "phrase",
+      "translation": "сытый по горло, уставший от чего-либо",
+      "definition": "annoyed or bored with something that has continued for too long",
+      "example": "I'm [fed up] with waiting for the bus every morning.",
+      "exampleRu": "Мне надоело каждое утро ждать автобус.",
+      "collocations": [
+        "be fed up with sth",
+        "get fed up",
+        "fed up with -ing",
+        "totally fed up"
+      ],
+      "pattern": "be/get fed up with sth / with + -ing",
+      "trap": "'Fed up WITH sth', not 'fed up from' or 'fed up of' in careful English (though 'of' is common in speech).",
+      "wrong": [
+        "feed up",
+        "fat up"
+      ],
+      "tags": [
+        "emotions",
+        "annoyance"
+      ],
+      "accepted": [
+        "fed up",
+        "be fed up",
+        "am fed up",
+        "was fed up",
+        "get fed up"
+      ]
+    },
+    {
+      "term": "coax",
+      "ipa": "kəʊks",
+      "type": "word",
+      "translation": "уговаривать, улещивать",
+      "definition": "to persuade someone gently and patiently to do something",
+      "example": "It took ten minutes to [coax] the cat out from under the bed.",
+      "exampleRu": "Понадобилось десять минут, чтобы выманить кота из-под кровати.",
+      "collocations": [
+        "coax sb into doing sth",
+        "coax sb out of sth",
+        "gently coax",
+        "coax a smile out of sb"
+      ],
+      "pattern": "coax sb into doing sth · coax sb out (of sth)",
+      "trap": "Coax = soft, kind persuading (like with a child or pet). 'Coax sb INTO doing', not 'coax sb to'.",
+      "wrong": [
+        "force",
+        "push"
+      ],
+      "tags": [
+        "persuasion",
+        "verbs"
+      ],
+      "accepted": [
+        "coax",
+        "coaxed",
+        "coaxing",
+        "coaxes"
+      ]
+    },
+    {
+      "term": "pressurise",
+      "ipa": "ˈpreʃəraɪz",
+      "type": "word",
+      "translation": "оказывать давление, давить",
+      "definition": "to try hard to make someone do something by arguing, threatening or insisting",
+      "example": "Don't let your friends [pressurise] you into buying a new phone.",
+      "exampleRu": "Не позволяй друзьям давить на тебя, чтобы ты купил новый телефон.",
+      "collocations": [
+        "pressurise sb into doing sth",
+        "feel pressurised",
+        "be pressurised to do sth"
+      ],
+      "pattern": "pressurise sb into doing sth (UK) · pressure sb (US)",
+      "trap": "British 'pressurise', American 'pressure sb'. No 'on': not 'pressurise on sb'.",
+      "wrong": [
+        "press on",
+        "push on"
+      ],
+      "tags": [
+        "persuasion",
+        "verbs"
+      ],
+      "accepted": [
+        "pressurise",
+        "pressurize",
+        "pressure",
+        "pressurised",
+        "pressurized"
+      ]
+    },
+    {
+      "term": "reason with sb",
+      "ipa": "ˈriːzn wɪð ˌsʌmbədi",
+      "type": "phrasal-verb",
+      "translation": "убеждать доводами, вразумлять",
+      "definition": "to try to persuade someone to be sensible by giving them good arguments",
+      "example": "I tried to [reason with] him, but he wouldn't listen.",
+      "exampleRu": "Я пытался его вразумить, но он не слушал.",
+      "collocations": [
+        "try to reason with sb",
+        "impossible to reason with",
+        "there's no reasoning with sb"
+      ],
+      "pattern": "try to reason with sb · there's no reasoning with sb",
+      "trap": "Needs 'with': 'reason with my boss', not 'reason my boss'.",
+      "wrong": [
+        "argue to",
+        "explain to"
+      ],
+      "tags": [
+        "persuasion",
+        "phrasal verbs"
+      ],
+      "accepted": [
+        "reason with sb",
+        "reason with someone",
+        "reason with",
+        "reasoned with",
+        "reasoning with"
+      ]
+    },
+    {
+      "term": "win sb over",
+      "ipa": "ˌwɪn ˌsʌmbədi ˈəʊvə",
+      "type": "phrasal-verb",
+      "translation": "переманивать на свою сторону, завоевывать расположение",
+      "definition": "to get someone to support you or like you, when they didn't at first",
+      "example": "Her honest speech [won over] even the most sceptical managers.",
+      "exampleRu": "Её честная речь расположила к ней даже самых скептичных менеджеров.",
+      "collocations": [
+        "win sb over to sth",
+        "win over the audience",
+        "try to win sb over",
+        "finally won sb over"
+      ],
+      "pattern": "win sb over · win over the audience/voters",
+      "trap": "Past is 'won', not 'winned'. Use 'over': not 'win sb on' or 'win sb up'.",
+      "wrong": [
+        "winned over",
+        "win up"
+      ],
+      "tags": [
+        "persuasion",
+        "phrasal verbs"
+      ],
+      "accepted": [
+        "win sb over",
+        "win over",
+        "won over",
+        "win someone over",
+        "winning over"
+      ]
+    },
+    {
+      "term": "entice",
+      "ipa": "ɪnˈtaɪs",
+      "type": "word",
+      "translation": "заманивать, соблазнять",
+      "definition": "to persuade someone to do something by offering them something nice",
+      "example": "Free pizza [enticed] lots of students to come to the meeting.",
+      "exampleRu": "Бесплатная пицца заманила на собрание кучу студентов.",
+      "collocations": [
+        "entice sb to do sth",
+        "entice sb into sth",
+        "entice customers",
+        "an enticing offer"
+      ],
+      "pattern": "entice sb to do sth / into (doing) sth",
+      "trap": "Entice = attract with something pleasant (a reward). The adjective 'enticing' = заманчивый.",
+      "wrong": [
+        "forced",
+        "pushed"
+      ],
+      "tags": [
+        "persuasion",
+        "verbs"
+      ],
+      "accepted": [
+        "entice",
+        "enticed",
+        "entices",
+        "enticing"
+      ]
+    },
+    {
+      "term": "manipulate",
+      "ipa": "məˈnɪpjuleɪt",
+      "type": "word",
+      "translation": "манипулировать",
+      "definition": "to control or influence someone in a clever, unfair or dishonest way",
+      "example": "He [manipulates] people by making them feel guilty.",
+      "exampleRu": "Он манипулирует людьми, заставляя их чувствовать вину.",
+      "collocations": [
+        "manipulate sb into doing sth",
+        "manipulate the truth",
+        "emotionally manipulate",
+        "feel manipulated"
+      ],
+      "pattern": "manipulate sb (into doing sth)",
+      "trap": "No 'with' or 'by': 'manipulate people', not 'manipulate with people' (Russian «манипулировать кем-то»).",
+      "wrong": [
+        "manipulates with",
+        "control with"
+      ],
+      "tags": [
+        "persuasion",
+        "verbs"
+      ],
+      "accepted": [
+        "manipulate",
+        "manipulates",
+        "manipulated",
+        "manipulating"
+      ]
+    },
+    {
+      "term": "eavesdrop",
+      "ipa": "ˈiːvzdrɒp",
+      "type": "word",
+      "translation": "подслушивать",
+      "definition": "to listen secretly to other people's conversation",
+      "example": "I wasn't trying to [eavesdrop], but they were talking really loudly.",
+      "exampleRu": "Я не пытался подслушивать, но они говорили очень громко.",
+      "collocations": [
+        "eavesdrop on sb",
+        "eavesdrop on a conversation",
+        "caught eavesdropping"
+      ],
+      "pattern": "eavesdrop on sb/sth",
+      "trap": "Eavesdrop ON sb. Compare: 'overhear' = hear by accident; 'eavesdrop' = on purpose.",
+      "wrong": [
+        "overhear",
+        "listen on"
+      ],
+      "tags": [
+        "listening",
+        "verbs"
+      ],
+      "accepted": [
+        "eavesdrop",
+        "eavesdropping",
+        "eavesdropped",
+        "eavesdrop on"
+      ]
+    },
+    {
+      "term": "miss out",
+      "ipa": "ˌmɪs ˈaʊt",
+      "type": "phrasal-verb",
+      "translation": "упускать (возможность, выгоду)",
+      "definition": "to lose a chance to do or have something good",
+      "example": "Book now, or you'll [miss out] on the early-bird discount.",
+      "exampleRu": "Бронируй сейчас, а то упустишь скидку за раннее бронирование.",
+      "collocations": [
+        "miss out on sth",
+        "don't want to miss out",
+        "feel like you're missing out",
+        "FOMO (fear of missing out)"
+      ],
+      "pattern": "miss out (on sth)",
+      "trap": "'Miss out ON a chance', not 'miss out a chance'.",
+      "wrong": [
+        "miss off",
+        "lose out of"
+      ],
+      "tags": [
+        "opportunities",
+        "phrasal verbs"
+      ],
+      "accepted": [
+        "miss out",
+        "miss out on",
+        "missed out",
+        "missing out"
+      ]
+    },
+    {
+      "term": "trick sb",
+      "ipa": "ˈtrɪk ˌsʌmbədi",
+      "type": "phrase",
+      "translation": "обманывать кого-либо, разыгрывать",
+      "definition": "to make someone believe something false, to get something from them or as a joke",
+      "example": "The email [tricked] my grandad into giving away his bank details.",
+      "exampleRu": "Это письмо обманом заставило моего дедушку выдать данные карты.",
+      "collocations": [
+        "trick sb into doing sth",
+        "trick sb out of sth",
+        "play a trick on sb",
+        "get tricked"
+      ],
+      "pattern": "trick sb into doing sth · play a trick on sb",
+      "trap": "After 'trick sb' use INTO + -ing (tricked me into paying), never TO + verb. «Разыграть» = 'play a trick on sb'.",
+      "wrong": [
+        "cheated on",
+        "fooled with"
+      ],
+      "tags": [
+        "persuasion",
+        "honesty"
+      ],
+      "accepted": [
+        "trick sb",
+        "trick someone",
+        "trick",
+        "tricked",
+        "tricking"
+      ]
+    },
+    {
+      "term": "neat",
+      "ipa": "niːt",
+      "type": "word",
+      "translation": "аккуратный, опрятный, классный",
+      "definition": "tidy and in order; (informal, esp. US) very good, cool",
+      "example": "His desk is always [neat], with every pen in its place.",
+      "exampleRu": "Его стол всегда аккуратный, каждая ручка на своём месте.",
+      "collocations": [
+        "neat and tidy",
+        "neat handwriting",
+        "a neat idea",
+        "that's neat!"
+      ],
+      "pattern": "neat and tidy · a neat idea/trick",
+      "trap": "Two meanings: tidy (UK and US) and 'cool' (mostly American). 'Neat whisky' = without ice or water.",
+      "wrong": [
+        "tidyful",
+        "accurate"
+      ],
+      "tags": [
+        "describing",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "coming",
+      "ipa": "ˈkʌmɪŋ",
+      "type": "word",
+      "translation": "грядущий, приближающийся, идущий",
+      "definition": "happening soon; the next",
+      "example": "We'll talk about the budget in the [coming] weeks.",
+      "exampleRu": "Мы обсудим бюджет в ближайшие недели.",
+      "collocations": [
+        "in the coming weeks/months",
+        "the coming year",
+        "the coming days"
+      ],
+      "pattern": "in the coming days/weeks/months",
+      "trap": "«В ближайшие недели» = 'in the coming weeks', not 'in the nearest weeks'.",
+      "wrong": [
+        "nearest",
+        "next coming"
+      ],
+      "tags": [
+        "time",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "suggesting",
+      "ipa": "səˈdʒestɪŋ",
+      "type": "word",
+      "translation": "предлагающий, подсказывающий",
+      "definition": "(-ing form of 'suggest') putting forward an idea for others to consider",
+      "example": "Are you [suggesting] that I'm too lazy to cook?",
+      "exampleRu": "Ты что, намекаешь, что я слишком ленивый, чтобы готовить?",
+      "collocations": [
+        "are you suggesting (that)…?",
+        "I'm not suggesting…",
+        "suggesting that we…"
+      ],
+      "pattern": "Are you suggesting (that) + clause? · suggest + -ing / that…",
+      "trap": "'Suggest doing' or 'suggest that we do', never 'suggest sb to do' or 'suggest to do'.",
+      "wrong": [
+        "proposing to",
+        "offering"
+      ],
+      "tags": [
+        "conversation",
+        "verbs"
+      ],
+      "accepted": [
+        "suggesting",
+        "suggest",
+        "suggested",
+        "suggests"
+      ]
+    },
+    {
+      "term": "other",
+      "ipa": "ˈʌðə",
+      "type": "word",
+      "translation": "другой, иной",
+      "definition": "a different one, or the rest of a group",
+      "example": "Some people love winter, but [other] people can't stand the cold.",
+      "exampleRu": "Одни люди любят зиму, а другие терпеть не могут холод.",
+      "collocations": [
+        "the other day",
+        "each other",
+        "other people",
+        "on the other hand",
+        "the other one"
+      ],
+      "pattern": "other + plural noun · the other + one/noun · another + singular noun",
+      "trap": "'Other people' (plural) vs 'another person' (singular). Don't say 'anothers' or 'an other'.",
+      "wrong": [
+        "another",
+        "others"
+      ],
+      "tags": [
+        "grammar",
+        "determiners"
+      ]
+    },
+    {
+      "term": "sense",
+      "ipa": "sens",
+      "type": "word",
+      "translation": "смысл, чувство, здравый смысл",
+      "definition": "a meaning; a natural ability or feeling; good practical judgement",
+      "example": "It makes [sense] to book the tickets early, they're cheaper.",
+      "exampleRu": "Есть смысл бронировать билеты заранее — так дешевле.",
+      "collocations": [
+        "make sense",
+        "a sense of humour",
+        "common sense",
+        "there's no sense in doing sth",
+        "in a sense"
+      ],
+      "pattern": "it makes sense to do sth · have a sense of humour",
+      "trap": "«Имеет смысл» = 'it makes sense', not 'it has sense'. «Здравый смысл» = 'common sense'.",
+      "wrong": [
+        "meaning",
+        "feeling"
+      ],
+      "tags": [
+        "meaning",
+        "nouns"
+      ]
+    },
+    {
+      "term": "flatmate",
+      "ipa": "ˈflætmeɪt",
+      "type": "word",
+      "translation": "сосед/соседка по квартире",
+      "definition": "a person you share a flat with (UK); in the US: roommate",
+      "example": "My [flatmate] always forgets to buy toilet paper.",
+      "exampleRu": "Мой сосед по квартире вечно забывает купить туалетную бумагу.",
+      "collocations": [
+        "share a flat with a flatmate",
+        "look for a flatmate",
+        "my new flatmate"
+      ],
+      "pattern": "my flatmate (UK) = my roommate (US)",
+      "trap": "'Neighbour' lives next door; a 'flatmate' lives in the same flat.",
+      "wrong": [
+        "neighbour",
+        "flatfriend"
+      ],
+      "tags": [
+        "home",
+        "people"
+      ],
+      "accepted": [
+        "flatmate",
+        "flatmates",
+        "roommate"
+      ]
+    },
+    {
+      "term": "tactfully",
+      "ipa": "ˈtæktfəli",
+      "type": "word",
+      "translation": "тактично, деликатно",
+      "definition": "in a careful way that doesn't upset or embarrass people",
+      "example": "She [tactfully] reminded him that he still owed her money.",
+      "exampleRu": "Она тактично напомнила ему, что он всё ещё должен ей денег.",
+      "collocations": [
+        "tactfully suggest",
+        "put it tactfully",
+        "handle sth tactfully"
+      ],
+      "pattern": "tactfully + verb · say/put sth tactfully",
+      "trap": "Adjective 'tactful', opposite 'tactless'. Not 'tactically' (that's about strategy).",
+      "wrong": [
+        "tactically",
+        "tactly"
+      ],
+      "tags": [
+        "communication",
+        "adverbs"
+      ]
+    },
+    {
+      "term": "as in",
+      "ipa": "əz ˈɪn",
+      "type": "phrase",
+      "translation": "как в (выражении/примере)",
+      "definition": "used to explain exactly which word or meaning you are talking about",
+      "example": "My name is Mark, with a K, [as in] 'kite'.",
+      "exampleRu": "Меня зовут Марк, через K, как в слове «kite».",
+      "collocations": [
+        "as in…?",
+        "…, as in…",
+        "like as in"
+      ],
+      "pattern": "X, as in Y (spelling / clarifying meaning)",
+      "trap": "Not 'like in' or 'such as in' when you spell or clarify: 'B as in Bravo'.",
+      "wrong": [
+        "like at",
+        "same in"
+      ],
+      "tags": [
+        "conversation",
+        "clarifying"
+      ],
+      "accepted": [
+        "as in"
+      ]
+    },
+    {
+      "term": "as though",
+      "ipa": "əz ˈðəʊ",
+      "type": "phrase",
+      "translation": "как будто, словно",
+      "definition": "in a way that suggests something is true (when it may not be)",
+      "example": "He talks [as though] he owns the whole company.",
+      "exampleRu": "Он говорит так, как будто ему принадлежит вся компания.",
+      "collocations": [
+        "look as though",
+        "sound as though",
+        "feel as though",
+        "act as though"
+      ],
+      "pattern": "look/sound/feel/act as though + clause",
+      "trap": "Same as 'as if'. For unreal situations use past: 'as though he were the boss'.",
+      "wrong": [
+        "as like",
+        "like as"
+      ],
+      "tags": [
+        "linking",
+        "comparison"
+      ],
+      "accepted": [
+        "as though",
+        "as if"
+      ]
+    },
+    {
+      "term": "authentically",
+      "ipa": "ɔːˈθentɪkli",
+      "type": "word",
+      "translation": "подлинно, искренне, аутентично",
+      "definition": "in a real, genuine and honest way; not fake",
+      "example": "The restaurant cooks [authentically] Italian food, just like in Naples.",
+      "exampleRu": "Ресторан готовит настоящую итальянскую еду, как в Неаполе.",
+      "collocations": [
+        "live authentically",
+        "speak authentically",
+        "authentically made",
+        "an authentic experience"
+      ],
+      "pattern": "authentically + adjective / verb",
+      "trap": "Adjective 'authentic', noun 'authenticity'. Stress: au-THEN-ti-cal-ly.",
+      "wrong": [
+        "truthly",
+        "originally"
+      ],
+      "tags": [
+        "honesty",
+        "adverbs"
+      ]
+    },
+    {
+      "term": "encouraging",
+      "ipa": "ɪnˈkʌrɪdʒɪŋ",
+      "type": "word",
+      "translation": "ободряющий, поощряющий",
+      "definition": "giving someone confidence or hope",
+      "example": "My teacher was very [encouraging] when I started learning English.",
+      "exampleRu": "Мой учитель очень поддерживал меня, когда я начал учить английский.",
+      "collocations": [
+        "encouraging words",
+        "be encouraging",
+        "an encouraging sign",
+        "encouraging results"
+      ],
+      "pattern": "be encouraging (to sb) · encouraging words/news",
+      "trap": "The person/news is 'encouraging'; you feel 'encouraged'.",
+      "wrong": [
+        "encouraged",
+        "courageous"
+      ],
+      "tags": [
+        "feelings",
+        "-ing adjective"
+      ]
+    },
+    {
+      "term": "enthusiastic",
+      "ipa": "ɪnˌθjuːziˈæstɪk",
+      "type": "word",
+      "translation": "полный энтузиазма, восторженный",
+      "definition": "showing a lot of excitement and interest",
+      "example": "The kids were really [enthusiastic] about the school trip.",
+      "exampleRu": "Дети были в полном восторге от школьной поездки.",
+      "collocations": [
+        "enthusiastic about sth",
+        "an enthusiastic welcome",
+        "wildly enthusiastic"
+      ],
+      "pattern": "be enthusiastic about sth",
+      "trap": "'Enthusiastic ABOUT sth', not 'enthusiastic of/for'. Noun: 'enthusiasm'.",
+      "wrong": [
+        "enthusiasm",
+        "enthusiastical"
+      ],
+      "tags": [
+        "feelings",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "humble",
+      "ipa": "ˈhʌmbl",
+      "type": "word",
+      "translation": "скромный, смиренный",
+      "definition": "not thinking you are better or more important than other people",
+      "example": "Even after winning the award, she stayed [humble] and thanked her team.",
+      "exampleRu": "Даже после награды она осталась скромной и поблагодарила команду.",
+      "collocations": [
+        "stay humble",
+        "a humble person",
+        "humble beginnings",
+        "in my humble opinion"
+      ],
+      "pattern": "stay/remain humble · from humble beginnings",
+      "trap": "Say the h: ˈhʌmbl. 'Modest' is close; 'humble' can also mean simple or poor (a humble home). Noun: 'humility'.",
+      "wrong": [
+        "humility",
+        "shy"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "limits",
+      "ipa": "ˈlɪmɪts",
+      "type": "word",
+      "translation": "пределы, границы",
+      "definition": "the greatest amount or degree of something that is possible or allowed",
+      "example": "I love my job, but I know my [limits] and never work weekends.",
+      "exampleRu": "Я люблю свою работу, но знаю свои пределы и не работаю по выходным.",
+      "collocations": [
+        "know your limits",
+        "push your limits",
+        "within limits",
+        "off limits",
+        "test the limits"
+      ],
+      "pattern": "know/push/test your limits · within limits",
+      "trap": "'Know your limits', not 'know your borders' (borders = between countries).",
+      "wrong": [
+        "borders",
+        "frontiers"
+      ],
+      "tags": [
+        "character",
+        "nouns"
+      ],
+      "accepted": [
+        "limits",
+        "limit"
+      ]
+    },
+    {
+      "term": "rub off on sb",
+      "ipa": "ˌrʌb ˈɒf ɒn ˌsʌmbədi",
+      "type": "phrasal-verb",
+      "translation": "передаваться (о привычках, чертах характера)",
+      "definition": "(of a quality or habit) to pass to someone because they spend time with you",
+      "example": "Her love of reading has [rubbed off on] her kids.",
+      "exampleRu": "Её любовь к чтению передалась её детям.",
+      "collocations": [
+        "rub off on sb",
+        "sb's enthusiasm rubbed off on me",
+        "hope it rubs off on you"
+      ],
+      "pattern": "sb's habit/quality rubs off on sb",
+      "trap": "The quality is the subject: 'His optimism rubbed off on me', not 'I rubbed off his optimism'.",
+      "wrong": [
+        "rubbed on to",
+        "rubbed over"
+      ],
+      "tags": [
+        "character",
+        "phrasal verbs"
+      ],
+      "accepted": [
+        "rub off on sb",
+        "rub off on",
+        "rubbed off on",
+        "rubs off on",
+        "rub off on someone"
+      ]
+    },
+    {
+      "term": "strive",
+      "ipa": "straɪv",
+      "type": "word",
+      "translation": "стремиться, прилагать усилия",
+      "definition": "to try very hard to achieve something (formal)",
+      "example": "We always [strive] to give our customers the best service.",
+      "exampleRu": "Мы всегда стремимся обслуживать клиентов как можно лучше.",
+      "collocations": [
+        "strive to do sth",
+        "strive for sth",
+        "strive for perfection",
+        "constantly strive"
+      ],
+      "pattern": "strive to do sth · strive for sth",
+      "trap": "Past: 'strove' (or 'strived'), participle 'striven'. 'Strive FOR success', not 'strive to success'.",
+      "wrong": [
+        "aspire on",
+        "try at"
+      ],
+      "tags": [
+        "ambition",
+        "verbs"
+      ],
+      "accepted": [
+        "strive",
+        "strives",
+        "strove",
+        "strived",
+        "striving"
+      ]
+    },
+    {
+      "term": "understanding",
+      "ipa": "ˌʌndəˈstændɪŋ",
+      "type": "word",
+      "translation": "понимание, чуткий, понимающий",
+      "definition": "(adjective) kind and patient about other people's problems; (noun) knowledge of how something works",
+      "example": "My boss was very [understanding] when my son got ill.",
+      "exampleRu": "Мой начальник отнёсся с большим пониманием, когда мой сын заболел.",
+      "collocations": [
+        "be understanding about sth",
+        "a good understanding of sth",
+        "show understanding",
+        "an understanding friend"
+      ],
+      "pattern": "be understanding (about sth) · a good understanding of sth",
+      "trap": "As an adjective: 'She was understanding', not 'She was understandable' (understandable = can be understood).",
+      "wrong": [
+        "understandable",
+        "understood"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "entrepreneurs",
+      "ipa": "ˌɒntrəprəˈnɜːz",
+      "type": "word",
+      "translation": "предприниматели",
+      "definition": "people who start their own businesses, usually taking risks to make money",
+      "example": "The city offers cheap office space to young [entrepreneurs].",
+      "exampleRu": "Город предлагает дешёвые офисы молодым предпринимателям.",
+      "collocations": [
+        "young entrepreneurs",
+        "successful entrepreneurs",
+        "tech entrepreneurs",
+        "a serial entrepreneur"
+      ],
+      "pattern": "a/an (young/successful) entrepreneur · entrepreneurs",
+      "trap": "Spelling: entre-PRE-neur (from French). Stress on the last syllable: ˌɒntrəprəˈnɜː.",
+      "wrong": [
+        "businessers",
+        "enterprisers"
+      ],
+      "tags": [
+        "work",
+        "people"
+      ],
+      "accepted": [
+        "entrepreneurs",
+        "entrepreneur"
+      ]
+    },
+    {
+      "term": "environmentalists",
+      "ipa": "ɪnˌvaɪrənˈmentəlɪsts",
+      "type": "word",
+      "translation": "экологи, защитники окружающей среды",
+      "definition": "people who try to protect the natural environment",
+      "example": "[Environmentalists] are protesting against the new airport.",
+      "exampleRu": "Экологи протестуют против нового аэропорта.",
+      "collocations": [
+        "environmentalists warn",
+        "environmentalists protest",
+        "a leading environmentalist"
+      ],
+      "pattern": "an environmentalist · environmentalists say/warn/protest",
+      "trap": "An 'ecologist' is usually a scientist; an 'environmentalist' is an activist.",
+      "wrong": [
+        "ecologs",
+        "naturists"
+      ],
+      "tags": [
+        "environment",
+        "people"
+      ],
+      "accepted": [
+        "environmentalists",
+        "environmentalist"
+      ]
+    },
+    {
+      "term": "explorers",
+      "ipa": "ɪkˈsplɔːrəz",
+      "type": "word",
+      "translation": "исследователи, первооткрыватели",
+      "definition": "people who travel to places nobody has been to before to learn about them",
+      "example": "Early [explorers] used the stars to find their way across the ocean.",
+      "exampleRu": "Первые путешественники-исследователи ориентировались по звёздам в океане.",
+      "collocations": [
+        "polar explorers",
+        "early explorers",
+        "a famous explorer",
+        "space explorers"
+      ],
+      "pattern": "an explorer · early/famous/polar explorers",
+      "trap": "'Explorer' travels and discovers; 'researcher' studies in a lab or library.",
+      "wrong": [
+        "researchers",
+        "discoverers"
+      ],
+      "tags": [
+        "travel",
+        "people"
+      ],
+      "accepted": [
+        "explorers",
+        "explorer"
+      ]
+    },
+    {
+      "term": "humanitarians",
+      "ipa": "hjuːˌmænɪˈteəriənz",
+      "type": "word",
+      "translation": "гуманисты, филантропы",
+      "definition": "people who work to reduce suffering and improve people's lives",
+      "example": "Many [humanitarians] travelled to the area to help after the earthquake.",
+      "exampleRu": "После землетрясения многие гуманитарные работники приехали помочь.",
+      "collocations": [
+        "a well-known humanitarian",
+        "humanitarian aid",
+        "a humanitarian crisis"
+      ],
+      "pattern": "a humanitarian · humanitarian aid/work/crisis",
+      "trap": "'Humanitarian' = helping people; 'humanist' = a philosophy without religion. Not 'humanists' here.",
+      "wrong": [
+        "humanists",
+        "humanitars"
+      ],
+      "tags": [
+        "society",
+        "people"
+      ],
+      "accepted": [
+        "humanitarians",
+        "humanitarian"
+      ]
+    }
+  ]
+}
