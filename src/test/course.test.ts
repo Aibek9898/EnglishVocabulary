@@ -12,6 +12,7 @@ const LISTS: [file: string, size: number][] = [
   ['course-10-lesson-17-november', 12],
   ['course-11-lesson-20-november', 23],
   ['course-202612031200-lesson-3-december', 38],
+  ['course-202612151200-lesson-15-december', 82],
 ];
 
 for (const [file, size] of LISTS) {
