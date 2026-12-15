@@ -1,0 +1,2277 @@
+{
+  "id": "course-202612151200-lesson-15-december",
+  "title": "Lesson — 15 December",
+  "description": "Your words for 15 December: the ethics of travel photography, rules and laws (restrict, prohibit, impose), character words and 'should' in different meanings.",
+  "course": true,
+  "items": [
+    {
+      "term": "smuggle",
+      "ipa": "ˈsmʌɡl",
+      "type": "word",
+      "translation": "провозить контрабандой, тайком проносить",
+      "definition": "to take things or people into or out of a place secretly and often illegally",
+      "example": "He tried to [smuggle] a camera into the concert inside his jacket.",
+      "exampleRu": "Он пытался тайком пронести камеру на концерт под курткой.",
+      "collocations": [
+        "smuggle sth into/out of",
+        "smuggle drugs/goods",
+        "be caught smuggling"
+      ],
+      "pattern": "smuggle sth into/out of a place",
+      "trap": "Smuggle sth INTO a place (not 'to'). «Контрабанда» as a noun is 'smuggling'; the person is a 'smuggler'.",
+      "wrong": [
+        "contraband",
+        "transport secretly"
+      ],
+      "tags": [
+        "crime",
+        "verbs"
+      ],
+      "accepted": [
+        "smuggle",
+        "smuggled",
+        "smuggles",
+        "smuggling"
+      ]
+    },
+    {
+      "term": "legal",
+      "ipa": "ˈliːɡl",
+      "type": "word",
+      "translation": "законный, легальный",
+      "definition": "allowed by the law; connected with the law",
+      "example": "Is it [legal] to fly a drone over the beach here?",
+      "exampleRu": "Законно ли здесь запускать дрон над пляжем?",
+      "collocations": [
+        "perfectly legal",
+        "legal advice",
+        "take legal action",
+        "legal requirement"
+      ],
+      "pattern": "it is legal to do sth",
+      "trap": "«Юридический» is often 'legal' too (legal advice), but never 'juridical' in everyday English. Opposite: 'illegal', not 'unlegal'.",
+      "wrong": [
+        "juridical",
+        "legislative"
+      ],
+      "tags": [
+        "law",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "social",
+      "ipa": "ˈsəʊʃl",
+      "type": "word",
+      "translation": "социальный, общественный",
+      "definition": "connected with society and the way people live together; connected with meeting people for fun",
+      "example": "Taking photos of strangers raises [social] as well as legal questions.",
+      "exampleRu": "Съёмка незнакомцев поднимает не только правовые, но и социальные вопросы.",
+      "collocations": [
+        "social media",
+        "social norms",
+        "social problems",
+        "social life"
+      ],
+      "pattern": "social + noun",
+      "trap": "«Общественный транспорт» is 'public transport', not 'social transport'. 'Social' = about society or friends.",
+      "wrong": [
+        "societal",
+        "sociable"
+      ],
+      "tags": [
+        "society",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "ethical",
+      "ipa": "ˈeθɪkl",
+      "type": "word",
+      "translation": "этичный, этический",
+      "definition": "connected with beliefs about what is morally right and wrong; morally right",
+      "example": "Is it [ethical] to post photos of people without asking them?",
+      "exampleRu": "Этично ли выкладывать фото людей, не спросив их?",
+      "collocations": [
+        "ethical issue",
+        "ethical dilemma",
+        "ethical behaviour",
+        "highly unethical"
+      ],
+      "pattern": "it is (un)ethical to do sth",
+      "trap": "Opposite: 'unethical' (not 'non-ethical'). Stress on the first syllable: ETH-i-cal.",
+      "wrong": [
+        "ethic",
+        "moralic"
+      ],
+      "tags": [
+        "ethics",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "at our fingertips",
+      "ipa": "ət ˈaʊə ˈfɪŋɡətɪps",
+      "type": "idiom",
+      "translation": "под рукой, всегда доступный",
+      "definition": "very easy to get or use whenever we need it",
+      "example": "With smartphones, a camera is always [at our fingertips].",
+      "exampleRu": "Со смартфонами камера всегда у нас под рукой.",
+      "collocations": [
+        "at your fingertips",
+        "have sth at your fingertips",
+        "information at our fingertips"
+      ],
+      "pattern": "have sth at your/our fingertips",
+      "trap": "Plural and with 'at': 'at our fingertips', not 'on our finger' or 'under our hand' («под рукой»).",
+      "wrong": [
+        "under our hand",
+        "on our fingers"
+      ],
+      "tags": [
+        "idioms",
+        "technology"
+      ],
+      "accepted": [
+        "at our fingertips",
+        "at your fingertips",
+        "at my fingertips",
+        "at their fingertips"
+      ]
+    },
+    {
+      "term": "in public places",
+      "ipa": "ɪn ˈpʌblɪk ˈpleɪsɪz",
+      "type": "collocation",
+      "translation": "в общественных местах",
+      "definition": "in areas that anyone can use, like streets, parks and stations",
+      "example": "In many countries you can take photos [in public places] without permission.",
+      "exampleRu": "Во многих странах можно фотографировать в общественных местах без разрешения.",
+      "collocations": [
+        "smoking in public places",
+        "behave in public places",
+        "in a public place"
+      ],
+      "pattern": "do sth in public places",
+      "trap": "«Общественные места» = 'public places', not 'social places'.",
+      "wrong": [
+        "in social places",
+        "in society places"
+      ],
+      "tags": [
+        "places",
+        "photography",
+        "ethics"
+      ],
+      "accepted": [
+        "in public places",
+        "in a public place"
+      ]
+    },
+    {
+      "term": "private property",
+      "ipa": "ˈpraɪvət ˈprɒpəti",
+      "type": "collocation",
+      "translation": "частная собственность",
+      "definition": "land or buildings that belong to a person or company, not to the public",
+      "example": "The sign said the beach was [private property], so we didn't take any pictures.",
+      "exampleRu": "На табличке было написано, что пляж — частная собственность, поэтому мы не фотографировали.",
+      "collocations": [
+        "on private property",
+        "trespass on private property",
+        "respect private property"
+      ],
+      "pattern": "on private property",
+      "trap": "'On private property' (not 'in'). 'Property' here is uncountable: not 'a private property' for land in general.",
+      "wrong": [
+        "personal property",
+        "private own"
+      ],
+      "tags": [
+        "law",
+        "places"
+      ]
+    },
+    {
+      "term": "avoid fines",
+      "ipa": "əˈvɔɪd faɪnz",
+      "type": "collocation",
+      "translation": "избежать штрафов",
+      "definition": "to do what the rules say so that you don't have to pay money as a punishment",
+      "example": "Check the local rules before you fly a drone to [avoid fines].",
+      "exampleRu": "Проверьте местные правила, прежде чем запускать дрон, чтобы избежать штрафов.",
+      "collocations": [
+        "avoid heavy fines",
+        "avoid a fine",
+        "to avoid paying fines"
+      ],
+      "pattern": "avoid + noun / avoid + -ing",
+      "trap": "avoid + -ing: 'avoid getting a fine', not 'avoid to get'. «Штраф» = 'fine' (also 'penalty').",
+      "wrong": [
+        "escape penalties",
+        "avoid to pay"
+      ],
+      "tags": [
+        "law",
+        "money"
+      ],
+      "accepted": [
+        "avoid fines",
+        "avoid a fine",
+        "avoided fines",
+        "avoiding fines",
+        "avoid heavy fines"
+      ]
+    },
+    {
+      "term": "be mindful of",
+      "ipa": "bi ˈmaɪndfl əv",
+      "type": "phrase",
+      "translation": "помнить о, учитывать",
+      "definition": "to remember something and think about it carefully when you act",
+      "example": "Please [be mindful of] other people when you take photos in a crowd.",
+      "exampleRu": "Пожалуйста, учитывайте других людей, когда фотографируете в толпе.",
+      "collocations": [
+        "be mindful of others",
+        "be mindful of the rules",
+        "mindful of the risks"
+      ],
+      "pattern": "be mindful of sth/sb · be mindful that…",
+      "trap": "'Mindful OF', not 'mindful about'. It's a little formal: in speech also 'keep in mind'.",
+      "wrong": [
+        "be mindful about",
+        "be minded of"
+      ],
+      "tags": [
+        "ethics",
+        "phrases"
+      ],
+      "accepted": [
+        "be mindful of",
+        "mindful of",
+        "is mindful of",
+        "are mindful of",
+        "was mindful of"
+      ]
+    },
+    {
+      "term": "snap away",
+      "ipa": "snæp əˈweɪ",
+      "type": "phrasal-verb",
+      "translation": "щёлкать (фотографировать) без остановки",
+      "definition": "to take a lot of photos quickly, one after another",
+      "example": "Tourists were [snapping away] at the parade without thinking about the people in it.",
+      "exampleRu": "Туристы без остановки щёлкали парад, не думая о людях в нём.",
+      "collocations": [
+        "snap away at sth",
+        "start snapping away",
+        "snap away happily"
+      ],
+      "pattern": "snap away (at sth)",
+      "trap": "'Snap away AT sth', not 'snap away on'. 'Away' here means 'continuously', like 'chat away', 'work away'.",
+      "wrong": [
+        "snap off",
+        "snap out"
+      ],
+      "tags": [
+        "photography",
+        "phrasal verbs"
+      ],
+      "accepted": [
+        "snap away",
+        "snapped away",
+        "snapping away",
+        "snaps away"
+      ]
+    },
+    {
+      "term": "government buildings",
+      "ipa": "ˈɡʌvənmənt ˈbɪldɪŋz",
+      "type": "collocation",
+      "translation": "государственные здания",
+      "definition": "buildings where the state or its officials work, like ministries and parliaments",
+      "example": "In some countries it's forbidden to photograph [government buildings].",
+      "exampleRu": "В некоторых странах запрещено фотографировать государственные здания.",
+      "collocations": [
+        "near government buildings",
+        "photograph government buildings",
+        "a government building"
+      ],
+      "pattern": "government + building",
+      "trap": "«Государственный» = 'government'/'state' before a noun, not 'governmental buildings' or 'state's buildings'.",
+      "wrong": [
+        "governmental houses",
+        "state houses"
+      ],
+      "tags": [
+        "places",
+        "law"
+      ],
+      "accepted": [
+        "government buildings",
+        "government building"
+      ]
+    },
+    {
+      "term": "entertainment spaces",
+      "ipa": "ˌentəˈteɪnmənt ˈspeɪsɪz",
+      "type": "collocation",
+      "translation": "места для развлечений (театры, кинотеатры)",
+      "definition": "places like theatres, cinemas and concert halls where people go to enjoy shows",
+      "example": "Many [entertainment spaces] don't allow cameras during the show.",
+      "exampleRu": "Во многих местах для развлечений нельзя снимать во время представления.",
+      "collocations": [
+        "entertainment venues",
+        "indoor entertainment spaces",
+        "an entertainment space"
+      ],
+      "pattern": "entertainment + space/venue",
+      "trap": "'Entertainment' is the noun used before 'spaces' (not 'entertaining spaces', which means 'fun spaces').",
+      "wrong": [
+        "entertaining spaces",
+        "amusement spaces"
+      ],
+      "tags": [
+        "places"
+      ],
+      "accepted": [
+        "entertainment spaces",
+        "entertainment space"
+      ]
+    },
+    {
+      "term": "historical and cultural sites",
+      "ipa": "hɪˈstɒrɪkl ənd ˈkʌltʃərəl saɪts",
+      "type": "collocation",
+      "translation": "исторические и культурные объекты",
+      "definition": "places that are important because of their history or culture, like temples and old castles",
+      "example": "Flash photography is often banned at [historical and cultural sites].",
+      "exampleRu": "На исторических и культурных объектах часто запрещена съёмка со вспышкой.",
+      "collocations": [
+        "visit historical sites",
+        "a cultural site",
+        "UNESCO heritage sites"
+      ],
+      "pattern": "historical/cultural + site",
+      "trap": "'Site' = place (not 'sight', which means 'view'). 'Historical' = connected with history; 'historic' = very important in history.",
+      "wrong": [
+        "historical and cultural sights",
+        "historic and culture sites"
+      ],
+      "tags": [
+        "places",
+        "culture"
+      ],
+      "accepted": [
+        "historical and cultural sites",
+        "historical sites",
+        "cultural sites"
+      ]
+    },
+    {
+      "term": "ban photography",
+      "ipa": "bæn fəˈtɒɡrəfi",
+      "type": "collocation",
+      "translation": "запрещать фотосъёмку",
+      "definition": "to officially say that people are not allowed to take photos",
+      "example": "The museum decided to [ban photography] in the new exhibition.",
+      "exampleRu": "Музей решил запретить фотосъёмку на новой выставке.",
+      "collocations": [
+        "photography is banned",
+        "ban flash photography",
+        "ban sb from doing sth"
+      ],
+      "pattern": "ban sth · ban sb from doing sth",
+      "trap": "'Ban sb FROM doing sth', not 'ban sb to do'. 'Photography' = taking photos (not 'photo' or 'photographing').",
+      "wrong": [
+        "ban photographs",
+        "forbid photographing"
+      ],
+      "tags": [
+        "rules",
+        "photography",
+        "ethics"
+      ],
+      "accepted": [
+        "ban photography",
+        "banned photography",
+        "bans photography",
+        "banning photography"
+      ]
+    },
+    {
+      "term": "impulsive",
+      "ipa": "ɪmˈpʌlsɪv",
+      "type": "word",
+      "translation": "импульсивный, действующий не подумав",
+      "definition": "doing things suddenly without thinking about what might happen",
+      "example": "It was an [impulsive] decision to take the photo, and I regretted it later.",
+      "exampleRu": "Это было импульсивное решение сделать фото, и потом я пожалел.",
+      "collocations": [
+        "an impulsive decision",
+        "impulsive buying",
+        "act on impulse"
+      ],
+      "pattern": "impulsive + person/decision",
+      "trap": "The noun is 'impulse' (on impulse). Don't confuse with 'impressive' (впечатляющий).",
+      "wrong": [
+        "impressive",
+        "impulsible"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "all-important",
+      "ipa": "ˌɔːl ɪmˈpɔːtnt",
+      "type": "word",
+      "translation": "крайне важный",
+      "definition": "extremely important; the most important",
+      "example": "Then comes the [all-important] question: did you ask before you took the picture?",
+      "exampleRu": "Затем следует крайне важный вопрос: вы спросили, прежде чем сделать снимок?",
+      "collocations": [
+        "the all-important question",
+        "the all-important final",
+        "all-important decision"
+      ],
+      "pattern": "the all-important + noun",
+      "trap": "Used before a noun, usually with 'the': 'the all-important question'. Not 'the most-important' with a hyphen.",
+      "wrong": [
+        "very-important",
+        "most-important"
+      ],
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "term": "consideration",
+      "ipa": "kənˌsɪdəˈreɪʃn",
+      "type": "word",
+      "translation": "соображение, фактор, который нужно учесть",
+      "definition": "something that you must think about when you decide something",
+      "example": "Safety is an important [consideration] when you photograph wild animals.",
+      "exampleRu": "Безопасность — важный фактор, когда вы фотографируете диких животных.",
+      "collocations": [
+        "an important consideration",
+        "take sth into consideration",
+        "under consideration"
+      ],
+      "pattern": "take sth into consideration · a(n) … consideration",
+      "trap": "'Take INTO consideration' (not 'take in consideration'). Also means 'care for others': 'show consideration for others'.",
+      "wrong": [
+        "considering",
+        "consideracy"
+      ],
+      "tags": [
+        "ethics",
+        "nouns"
+      ],
+      "accepted": [
+        "consideration",
+        "considerations"
+      ]
+    },
+    {
+      "term": "culturally sensitive",
+      "ipa": "ˈkʌltʃərəli ˈsensətɪv",
+      "type": "collocation",
+      "translation": "уважительный к местной культуре",
+      "definition": "careful not to offend people from another culture and respectful of their customs",
+      "example": "Travel photographers need to be [culturally sensitive], especially in religious places.",
+      "exampleRu": "Фотографам-путешественникам нужно уважать местную культуру, особенно в религиозных местах.",
+      "collocations": [
+        "be culturally sensitive",
+        "culturally sensitive issues",
+        "culturally insensitive"
+      ],
+      "pattern": "be culturally sensitive (to sth)",
+      "trap": "'Sensitive' = careful about others' feelings, not 'sensible' (разумный).",
+      "wrong": [
+        "culturally sensible",
+        "cultural sensitive"
+      ],
+      "tags": [
+        "culture",
+        "photography",
+        "ethics"
+      ]
+    },
+    {
+      "term": "upset someone",
+      "ipa": "ʌpˈset ˈsʌmwʌn",
+      "type": "phrase",
+      "translation": "расстроить, обидеть кого-то",
+      "definition": "to make someone feel unhappy, worried or angry",
+      "example": "Taking pictures at a funeral can [upset] the family.",
+      "exampleRu": "Фотографирование на похоронах может расстроить семью.",
+      "collocations": [
+        "upset sb deeply",
+        "be upset about/by sth",
+        "not want to upset anyone"
+      ],
+      "pattern": "upset sb · be upset about sth",
+      "trap": "Past form is also 'upset' (upset–upset–upset), not 'upsetted'.",
+      "wrong": [
+        "upsetted",
+        "disappoint to"
+      ],
+      "tags": [
+        "feelings",
+        "verbs"
+      ],
+      "accepted": [
+        "upset someone",
+        "upset",
+        "upsets",
+        "upsetting",
+        "upset somebody",
+        "upset people",
+        "upset sb"
+      ]
+    },
+    {
+      "term": "permission",
+      "ipa": "pəˈmɪʃn",
+      "type": "word",
+      "translation": "разрешение",
+      "definition": "the act of allowing someone to do something",
+      "example": "You need written [permission] to take photos inside the factory.",
+      "exampleRu": "Чтобы фотографировать на заводе, нужно письменное разрешение.",
+      "collocations": [
+        "give permission",
+        "get permission",
+        "without permission",
+        "permission to do sth"
+      ],
+      "pattern": "permission to do sth",
+      "trap": "Uncountable: 'permission', not 'a permission'. «Разрешение» as a document is 'a permit'.",
+      "wrong": [
+        "allowance",
+        "permit to"
+      ],
+      "tags": [
+        "rules",
+        "nouns"
+      ]
+    },
+    {
+      "term": "ask permission",
+      "ipa": "ɑːsk pəˈmɪʃn",
+      "type": "collocation",
+      "translation": "спросить разрешения",
+      "definition": "to ask someone if you are allowed to do something",
+      "example": "Always [ask permission] before you photograph someone's children.",
+      "exampleRu": "Всегда спрашивайте разрешения, прежде чем фотографировать чужих детей.",
+      "collocations": [
+        "ask sb's permission",
+        "ask for permission",
+        "ask permission to do sth"
+      ],
+      "pattern": "ask (sb's) permission (to do sth) · ask for permission",
+      "trap": "'Ask permission' or 'ask FOR permission', not 'ask a permission' or 'ask about permission'.",
+      "wrong": [
+        "ask a permission",
+        "ask about permission"
+      ],
+      "tags": [
+        "rules",
+        "ethics"
+      ],
+      "accepted": [
+        "ask permission",
+        "asked permission",
+        "asking permission",
+        "asks permission",
+        "ask for permission",
+        "asked for permission"
+      ]
+    },
+    {
+      "term": "passers-by",
+      "ipa": "ˌpɑːsəz ˈbaɪ",
+      "type": "word",
+      "translation": "прохожие",
+      "definition": "people who are walking past a place",
+      "example": "The street photographer took candid shots of [passers-by].",
+      "exampleRu": "Уличный фотограф снимал прохожих врасплох.",
+      "collocations": [
+        "curious passers-by",
+        "stop passers-by",
+        "a passer-by"
+      ],
+      "pattern": "a passer-by → passers-by",
+      "trap": "The plural is on the first word: 'passers-by', not 'passer-bys'.",
+      "wrong": [
+        "passer-bys",
+        "passing-bys"
+      ],
+      "tags": [
+        "people",
+        "nouns"
+      ],
+      "accepted": [
+        "passers-by",
+        "passer-by",
+        "passersby"
+      ]
+    },
+    {
+      "term": "front and centre",
+      "ipa": "ˌfrʌnt ənd ˈsentə",
+      "type": "idiom",
+      "translation": "на переднем плане, в центре внимания",
+      "definition": "in the most important or noticeable position",
+      "example": "In her photos, local people are always [front and centre], not the tourists.",
+      "exampleRu": "На её фотографиях в центре внимания всегда местные жители, а не туристы.",
+      "collocations": [
+        "put sth front and centre",
+        "be front and centre",
+        "front and centre of the debate"
+      ],
+      "pattern": "be/put sth front and centre",
+      "trap": "Fixed order: 'front and centre', not 'centre and front'. US spelling: 'front and center'.",
+      "wrong": [
+        "centre and front",
+        "in front and centre"
+      ],
+      "tags": [
+        "idioms"
+      ],
+      "accepted": [
+        "front and centre",
+        "front and center"
+      ]
+    },
+    {
+      "term": "ethical considerations",
+      "ipa": "ˈeθɪkl kənˌsɪdəˈreɪʃnz",
+      "type": "collocation",
+      "translation": "этические соображения",
+      "definition": "questions about what is morally right that you must think about",
+      "example": "There are serious [ethical considerations] when you photograph people in poverty.",
+      "exampleRu": "Когда снимаешь людей в бедности, возникают серьёзные этические соображения.",
+      "collocations": [
+        "raise ethical considerations",
+        "ethical considerations about sth",
+        "legal and ethical considerations"
+      ],
+      "pattern": "ethical considerations (about/around sth)",
+      "trap": "Usually plural. 'Ethical', not 'ethic' before a noun.",
+      "wrong": [
+        "ethic considerations",
+        "moral considering"
+      ],
+      "tags": [
+        "ethics"
+      ],
+      "accepted": [
+        "ethical considerations",
+        "ethical consideration"
+      ]
+    },
+    {
+      "term": "pose",
+      "ipa": "pəʊz",
+      "type": "word",
+      "translation": "позировать",
+      "definition": "to sit or stand in a particular position so that someone can photograph or paint you",
+      "example": "The kids were happy to [pose] for a photo in front of the temple.",
+      "exampleRu": "Дети были рады попозировать для фото перед храмом.",
+      "collocations": [
+        "pose for a photo",
+        "pose with sb",
+        "strike a pose"
+      ],
+      "pattern": "pose for a photo/picture",
+      "trap": "'Pose FOR a photo', not 'pose to a photo'. Also a verb 'pose a question/problem' = ставить вопрос.",
+      "wrong": [
+        "posture",
+        "make pose"
+      ],
+      "tags": [
+        "photography",
+        "verbs"
+      ],
+      "accepted": [
+        "pose",
+        "posed",
+        "poses",
+        "posing"
+      ]
+    },
+    {
+      "term": "act naturally",
+      "ipa": "ækt ˈnætʃrəli",
+      "type": "collocation",
+      "translation": "вести себя естественно",
+      "definition": "to behave as you usually do, as if nobody is watching or photographing you",
+      "example": "Just ignore the camera and [act naturally].",
+      "exampleRu": "Просто не обращайте внимания на камеру и ведите себя естественно.",
+      "collocations": [
+        "try to act naturally",
+        "act naturally in front of the camera",
+        "behave naturally"
+      ],
+      "pattern": "act + adverb",
+      "trap": "After 'act' use an adverb: 'act naturally', not 'act natural' in formal English (though 'act natural' is common in speech).",
+      "wrong": [
+        "act naturelly",
+        "play natural"
+      ],
+      "tags": [
+        "behaviour",
+        "photography",
+        "ethics"
+      ],
+      "accepted": [
+        "act naturally",
+        "acted naturally",
+        "acting naturally",
+        "acts naturally",
+        "act natural"
+      ]
+    },
+    {
+      "term": "stubborn",
+      "ipa": "ˈstʌbən",
+      "type": "word",
+      "translation": "упрямый",
+      "definition": "refusing to change your opinion or behaviour even when you should",
+      "example": "My grandfather is too [stubborn] to let anyone take his picture.",
+      "exampleRu": "Мой дедушка слишком упрям, чтобы позволить кому-то себя сфотографировать.",
+      "collocations": [
+        "as stubborn as a mule",
+        "stubborn refusal",
+        "stubborn stain"
+      ],
+      "pattern": "be stubborn (about sth)",
+      "trap": "Pronounced STUB-un (the 'b' after 'u' is one sound). Positive alternative: 'determined'.",
+      "wrong": [
+        "stubbing",
+        "obstinated"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "private",
+      "ipa": "ˈpraɪvət",
+      "type": "word",
+      "translation": "замкнутый, не любящий делиться личным",
+      "definition": "(about a person) not wanting to share thoughts, feelings or personal life with others",
+      "example": "She's a very [private] person and never posts photos of her family.",
+      "exampleRu": "Она очень замкнутый человек и никогда не выкладывает фото семьи.",
+      "collocations": [
+        "a very private person",
+        "private life",
+        "keep sth private"
+      ],
+      "pattern": "a private person",
+      "trap": "About people it means 'not sharing personal things', not «частный». Compare 'secretive', which is more negative.",
+      "wrong": [
+        "privacy",
+        "privat"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "be frowned upon",
+      "ipa": "bi fraʊnd əˈpɒn",
+      "type": "phrase",
+      "translation": "осуждаться, не одобряться",
+      "definition": "to be considered wrong or not acceptable by most people",
+      "example": "Photographing people while they pray [is frowned upon] in most cultures.",
+      "exampleRu": "Фотографировать молящихся людей не одобряется в большинстве культур.",
+      "collocations": [
+        "be frowned upon in sth",
+        "be frowned on",
+        "is generally frowned upon"
+      ],
+      "pattern": "sth is frowned upon (by sb)",
+      "trap": "Passive and with 'upon/on': 'it is frowned upon', not 'it is frowned at'.",
+      "wrong": [
+        "is frowned at",
+        "is frowned about"
+      ],
+      "tags": [
+        "culture",
+        "rules"
+      ],
+      "accepted": [
+        "be frowned upon",
+        "is frowned upon",
+        "are frowned upon",
+        "was frowned upon",
+        "frowned upon",
+        "be frowned on",
+        "is frowned on"
+      ]
+    },
+    {
+      "term": "exploitative",
+      "ipa": "ɪkˈsplɔɪtətɪv",
+      "type": "word",
+      "translation": "эксплуататорский, использующий других",
+      "definition": "using people unfairly for your own advantage",
+      "example": "Some people think poverty tourism is [exploitative].",
+      "exampleRu": "Некоторые считают «туризм в трущобы» эксплуататорским.",
+      "collocations": [
+        "exploitative photos",
+        "exploitative practices",
+        "deeply exploitative"
+      ],
+      "pattern": "be exploitative (of sb)",
+      "trap": "Adjective of 'exploit': 'exploitative', not 'exploiting' or 'exploitive' (rare).",
+      "wrong": [
+        "exploiting",
+        "exploitable"
+      ],
+      "tags": [
+        "ethics",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "inquisitive",
+      "ipa": "ɪnˈkwɪzətɪv",
+      "type": "word",
+      "translation": "любознательный, любопытный",
+      "definition": "interested in learning about many things and asking a lot of questions",
+      "example": "The [inquisitive] children gathered around to look at my camera.",
+      "exampleRu": "Любознательные дети собрались вокруг, чтобы посмотреть на мою камеру.",
+      "collocations": [
+        "an inquisitive mind",
+        "inquisitive child",
+        "inquisitive look"
+      ],
+      "pattern": "an inquisitive + person/mind",
+      "trap": "Usually positive (unlike 'nosy'). Not 'inquisitional'.",
+      "wrong": [
+        "inquisitional",
+        "inquiring about"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "trait",
+      "ipa": "treɪt",
+      "type": "word",
+      "translation": "черта (характера)",
+      "definition": "a particular quality in someone's character",
+      "example": "Patience is the most useful [trait] for a wildlife photographer.",
+      "exampleRu": "Терпение — самая полезная черта для фотографа дикой природы.",
+      "collocations": [
+        "character trait",
+        "personality trait",
+        "a positive trait"
+      ],
+      "pattern": "a … trait · personality/character trait",
+      "trap": "In British English 't' at the end is often silent in old usage, but modern speakers say /treɪt/. Not 'line of character' («черта» ≠ line).",
+      "wrong": [
+        "line",
+        "feature of character"
+      ],
+      "tags": [
+        "character",
+        "nouns"
+      ],
+      "accepted": [
+        "trait",
+        "traits"
+      ]
+    },
+    {
+      "term": "raise awareness",
+      "ipa": "reɪz əˈweənəs",
+      "type": "collocation",
+      "translation": "повышать осведомлённость",
+      "definition": "to make more people know about and understand a problem",
+      "example": "Her photos helped to [raise awareness] of plastic in the oceans.",
+      "exampleRu": "Её фотографии помогли привлечь внимание к пластику в океанах.",
+      "collocations": [
+        "raise awareness of/about sth",
+        "raise public awareness",
+        "help raise awareness"
+      ],
+      "pattern": "raise awareness of/about sth",
+      "trap": "'Raise' (поднимать что-то), not 'rise' (подниматься само): 'raise awareness', not 'rise awareness' or 'increase knowledge'.",
+      "wrong": [
+        "rise awareness",
+        "lift awareness"
+      ],
+      "tags": [
+        "society",
+        "collocations"
+      ],
+      "accepted": [
+        "raise awareness",
+        "raised awareness",
+        "raising awareness",
+        "raises awareness"
+      ]
+    },
+    {
+      "term": "unwritten rule",
+      "ipa": "ˌʌnˈrɪtn ruːl",
+      "type": "collocation",
+      "translation": "негласное правило",
+      "definition": "a rule that everyone knows and follows although it is not officially written down",
+      "example": "There's an [unwritten rule] that you don't photograph people eating.",
+      "exampleRu": "Есть негласное правило: не фотографировать людей, когда они едят.",
+      "collocations": [
+        "an unwritten rule that…",
+        "the unwritten rules of sth",
+        "break an unwritten rule"
+      ],
+      "pattern": "an unwritten rule (that …)",
+      "trap": "«Негласное» = 'unwritten', not 'silent' or 'unspoken rule' (unspoken is possible but less common).",
+      "wrong": [
+        "silent rule",
+        "unsaid rule"
+      ],
+      "tags": [
+        "rules",
+        "culture"
+      ],
+      "accepted": [
+        "unwritten rule",
+        "unwritten rules"
+      ]
+    },
+    {
+      "term": "vulnerable state",
+      "ipa": "ˈvʌlnərəbl steɪt",
+      "type": "collocation",
+      "translation": "уязвимое состояние",
+      "definition": "a condition in which someone can easily be hurt, physically or emotionally",
+      "example": "It's wrong to photograph people when they are in a [vulnerable state], for example after an accident.",
+      "exampleRu": "Неправильно фотографировать людей, когда они в уязвимом состоянии, например после аварии.",
+      "collocations": [
+        "in a vulnerable state",
+        "emotionally vulnerable",
+        "vulnerable people"
+      ],
+      "pattern": "be in a vulnerable state",
+      "trap": "'In a vulnerable state', with 'in'. The 'l' is pronounced: VUL-ner-a-ble.",
+      "wrong": [
+        "weak condition",
+        "vulnerable situation of"
+      ],
+      "tags": [
+        "ethics",
+        "feelings"
+      ],
+      "accepted": [
+        "vulnerable state",
+        "a vulnerable state"
+      ]
+    },
+    {
+      "term": "represent the situation",
+      "ipa": "ˌreprɪˈzent ðə ˌsɪtʃuˈeɪʃn",
+      "type": "collocation",
+      "translation": "правдиво отражать ситуацию",
+      "definition": "to show a situation as it really is",
+      "example": "One sad picture doesn't always [represent the situation] in the whole country.",
+      "exampleRu": "Один грустный снимок не всегда правдиво отражает ситуацию во всей стране.",
+      "collocations": [
+        "accurately represent the situation",
+        "represent the situation fairly",
+        "misrepresent the situation"
+      ],
+      "pattern": "(accurately) represent sth",
+      "trap": "'Represent' (show, describe), not 'present the situation' (просто представить). The opposite is 'misrepresent'.",
+      "wrong": [
+        "present the situation",
+        "reflect on the situation"
+      ],
+      "tags": [
+        "ethics",
+        "media"
+      ],
+      "accepted": [
+        "represent the situation",
+        "represents the situation",
+        "represented the situation",
+        "representing the situation"
+      ]
+    },
+    {
+      "term": "impoverished",
+      "ipa": "ɪmˈpɒvərɪʃt",
+      "type": "word",
+      "translation": "обедневший, очень бедный",
+      "definition": "very poor; made poor",
+      "example": "The photographer spent a month in an [impoverished] village in the mountains.",
+      "exampleRu": "Фотограф провёл месяц в бедной деревне в горах.",
+      "collocations": [
+        "impoverished area",
+        "impoverished families",
+        "an impoverished country"
+      ],
+      "pattern": "an impoverished + place/people",
+      "trap": "More formal than 'poor'. Spelling: im-POV-er-ished, from 'poverty'.",
+      "wrong": [
+        "impovered",
+        "poorish"
+      ],
+      "tags": [
+        "society",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "hopeless-looking",
+      "ipa": "ˈhəʊpləs ˌlʊkɪŋ",
+      "type": "word",
+      "translation": "выглядящий безнадёжно",
+      "definition": "seeming to have no hope; looking as if things cannot get better",
+      "example": "Charities often use photos of [hopeless-looking] children, which some find unfair.",
+      "exampleRu": "Благотворительные организации часто используют фото безнадёжно выглядящих детей, что некоторые считают несправедливым.",
+      "collocations": [
+        "hopeless-looking faces",
+        "a hopeless-looking situation",
+        "sad and hopeless-looking"
+      ],
+      "pattern": "adjective + -looking (= seeming …)",
+      "trap": "Compound adjective with a hyphen: like 'good-looking', 'tired-looking'. Not 'hopeless-looked'.",
+      "wrong": [
+        "hopeless-looked",
+        "hopelessly-looking"
+      ],
+      "tags": [
+        "appearance",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "jovial",
+      "ipa": "ˈdʒəʊviəl",
+      "type": "word",
+      "translation": "весёлый, жизнерадостный",
+      "definition": "cheerful and friendly",
+      "example": "The old fisherman was [jovial] and laughed as I took his picture.",
+      "exampleRu": "Старый рыбак был весел и смеялся, пока я его фотографировал.",
+      "collocations": [
+        "a jovial mood",
+        "jovial atmosphere",
+        "jovial character"
+      ],
+      "pattern": "a jovial + person/mood",
+      "trap": "Pronounced JOH-vee-al. A bit literary; in speech: 'cheerful'.",
+      "wrong": [
+        "joyous-like",
+        "jovian"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "make a living",
+      "ipa": "meɪk ə ˈlɪvɪŋ",
+      "type": "collocation",
+      "translation": "зарабатывать на жизнь",
+      "definition": "to earn the money you need to live",
+      "example": "He [makes a living] selling his photos to travel magazines.",
+      "exampleRu": "Он зарабатывает на жизнь, продавая свои фото журналам о путешествиях.",
+      "collocations": [
+        "make a living from/as/by doing sth",
+        "make a good living",
+        "earn a living"
+      ],
+      "pattern": "make a living (as/from/by + -ing)",
+      "trap": "'MAKE a living', not 'do a living' or 'make a life' («сделать жизнь»).",
+      "wrong": [
+        "do a living",
+        "make a life"
+      ],
+      "tags": [
+        "work",
+        "collocations"
+      ],
+      "accepted": [
+        "make a living",
+        "makes a living",
+        "made a living",
+        "making a living"
+      ]
+    },
+    {
+      "term": "respect nature",
+      "ipa": "rɪˈspekt ˈneɪtʃə",
+      "type": "collocation",
+      "translation": "уважать природу",
+      "definition": "to behave carefully so that you do not damage plants, animals or places",
+      "example": "Good wildlife photographers [respect nature] and never disturb the animals.",
+      "exampleRu": "Хорошие фотографы дикой природы уважают природу и никогда не беспокоят животных.",
+      "collocations": [
+        "respect nature and wildlife",
+        "show respect for nature",
+        "respect the environment"
+      ],
+      "pattern": "respect sth (no preposition)",
+      "trap": "Verb 'respect' takes a direct object: 'respect nature', not 'respect to nature'. With the noun: 'respect FOR nature'.",
+      "wrong": [
+        "respect to nature",
+        "respect the nature"
+      ],
+      "tags": [
+        "nature",
+        "ethics"
+      ],
+      "accepted": [
+        "respect nature",
+        "respects nature",
+        "respected nature",
+        "respecting nature"
+      ]
+    },
+    {
+      "term": "cause harm",
+      "ipa": "kɔːz hɑːm",
+      "type": "collocation",
+      "translation": "причинять вред",
+      "definition": "to hurt or damage someone or something",
+      "example": "Using a flash near nesting birds can [cause harm].",
+      "exampleRu": "Использование вспышки рядом с гнездящимися птицами может причинить вред.",
+      "collocations": [
+        "cause harm to sb/sth",
+        "cause serious harm",
+        "do no harm"
+      ],
+      "pattern": "cause harm (to sb/sth) · do harm",
+      "trap": "'Cause harm' or 'do harm', not 'make harm'. 'Harm' is uncountable: not 'a harm'.",
+      "wrong": [
+        "make harm",
+        "cause a harm"
+      ],
+      "tags": [
+        "nature",
+        "collocations"
+      ],
+      "accepted": [
+        "cause harm",
+        "causes harm",
+        "caused harm",
+        "causing harm"
+      ]
+    },
+    {
+      "term": "wildlife",
+      "ipa": "ˈwaɪldlaɪf",
+      "type": "word",
+      "translation": "дикая природа, животный мир",
+      "definition": "animals, birds and plants that live in natural conditions",
+      "example": "Don't feed the [wildlife] just to get a better photo.",
+      "exampleRu": "Не кормите диких животных только ради лучшего кадра.",
+      "collocations": [
+        "wildlife photography",
+        "protect wildlife",
+        "local wildlife"
+      ],
+      "pattern": "wildlife (uncountable)",
+      "trap": "Uncountable: 'the wildlife', not 'wildlifes' or 'a wildlife'. «Дикая природа» as scenery = 'the wild' / 'nature'.",
+      "wrong": [
+        "wild life",
+        "wildlifes"
+      ],
+      "tags": [
+        "nature",
+        "nouns"
+      ]
+    },
+    {
+      "term": "natural phenomena",
+      "ipa": "ˈnætʃrəl fəˈnɒmɪnə",
+      "type": "collocation",
+      "translation": "природные явления",
+      "definition": "things that happen in nature, like storms, eclipses or the northern lights",
+      "example": "He travels the world photographing [natural phenomena] like volcanoes and auroras.",
+      "exampleRu": "Он путешествует по миру, фотографируя природные явления, такие как вулканы и полярные сияния.",
+      "collocations": [
+        "rare natural phenomena",
+        "a natural phenomenon",
+        "weather phenomena"
+      ],
+      "pattern": "a phenomenon → phenomena",
+      "trap": "Singular 'phenomenon', plural 'phenomena' (not 'phenomenons' or 'a phenomena').",
+      "wrong": [
+        "natural phenomenons",
+        "nature phenomenas"
+      ],
+      "tags": [
+        "nature",
+        "nouns"
+      ],
+      "accepted": [
+        "natural phenomena",
+        "natural phenomenon"
+      ]
+    },
+    {
+      "term": "disturbance",
+      "ipa": "dɪˈstɜːbəns",
+      "type": "word",
+      "translation": "беспокойство, нарушение покоя",
+      "definition": "something that interrupts or upsets people or animals",
+      "example": "Drones can cause a lot of [disturbance] to birds.",
+      "exampleRu": "Дроны могут сильно беспокоить птиц.",
+      "collocations": [
+        "cause a disturbance",
+        "minimise disturbance",
+        "disturbance to wildlife"
+      ],
+      "pattern": "cause (a) disturbance (to sb/sth)",
+      "trap": "Noun of 'disturb': 'disturbance', not 'disturbing' or 'disturbation'.",
+      "wrong": [
+        "disturbation",
+        "disturbing"
+      ],
+      "tags": [
+        "nature",
+        "nouns"
+      ],
+      "accepted": [
+        "disturbance",
+        "disturbances"
+      ]
+    },
+    {
+      "term": "food supplies",
+      "ipa": "fuːd səˈplaɪz",
+      "type": "collocation",
+      "translation": "запасы пищи, источники корма",
+      "definition": "the food that people or animals have or can get",
+      "example": "Feeding animals for photos can change their natural [food supplies].",
+      "exampleRu": "Подкармливание животных ради фото может изменить их естественные источники корма.",
+      "collocations": [
+        "cut off food supplies",
+        "run out of food supplies",
+        "food supply"
+      ],
+      "pattern": "food supplies (usually plural)",
+      "trap": "'Supplies' (запасы), usually plural. Not 'food supplements' (пищевые добавки).",
+      "wrong": [
+        "food supplements",
+        "food stocking"
+      ],
+      "tags": [
+        "nature",
+        "nouns"
+      ],
+      "accepted": [
+        "food supplies",
+        "food supply"
+      ]
+    },
+    {
+      "term": "keep a safe distance",
+      "ipa": "kiːp ə seɪf ˈdɪstəns",
+      "type": "collocation",
+      "translation": "держаться на безопасном расстоянии",
+      "definition": "to stay far enough away from something so that you are not in danger and do not disturb it",
+      "example": "Always [keep a safe distance] from bears, even with a long lens.",
+      "exampleRu": "Всегда держитесь на безопасном расстоянии от медведей, даже с длиннофокусным объективом.",
+      "collocations": [
+        "keep a safe distance from sth",
+        "at a safe distance",
+        "keep your distance"
+      ],
+      "pattern": "keep a safe distance (from sth)",
+      "trap": "'KEEP a safe distance FROM', not 'hold a safe distance to'.",
+      "wrong": [
+        "hold a safe distance",
+        "keep a safety distance"
+      ],
+      "tags": [
+        "nature",
+        "safety"
+      ],
+      "accepted": [
+        "keep a safe distance",
+        "kept a safe distance",
+        "keeping a safe distance",
+        "keeps a safe distance"
+      ]
+    },
+    {
+      "term": "zoom feature",
+      "ipa": "zuːm ˈfiːtʃə",
+      "type": "collocation",
+      "translation": "функция приближения (зума)",
+      "definition": "the part of a camera or phone that makes faraway things look closer",
+      "example": "Use the [zoom feature] instead of walking up to the animals.",
+      "exampleRu": "Используйте зум вместо того, чтобы подходить к животным.",
+      "collocations": [
+        "use the zoom feature",
+        "zoom in on sth",
+        "a powerful zoom"
+      ],
+      "pattern": "zoom in (on sth)",
+      "trap": "Verb: 'zoom IN on sth' (приблизить), 'zoom out'. 'Feature' = функция.",
+      "wrong": [
+        "zoom function key",
+        "zooming option"
+      ],
+      "tags": [
+        "photography",
+        "technology"
+      ],
+      "accepted": [
+        "zoom feature",
+        "zoom features"
+      ]
+    },
+    {
+      "term": "walk down the aisle",
+      "ipa": "wɔːk daʊn ði aɪl",
+      "type": "idiom",
+      "translation": "идти к алтарю",
+      "definition": "to get married (literally: to walk to the front of the church at a wedding)",
+      "example": "Guests shouldn't stand in front of the photographer while the bride [walks down the aisle].",
+      "exampleRu": "Гостям не стоит загораживать фотографа, пока невеста идёт к алтарю.",
+      "collocations": [
+        "walk down the aisle with sb",
+        "finally walk down the aisle",
+        "before walking down the aisle"
+      ],
+      "pattern": "walk down the aisle (with sb)",
+      "trap": "'Aisle' is pronounced /aɪl/ (the 's' is silent), like 'I'll'.",
+      "wrong": [
+        "go to the altar",
+        "walk up the altar"
+      ],
+      "tags": [
+        "life events",
+        "idioms"
+      ],
+      "accepted": [
+        "walk down the aisle",
+        "walks down the aisle",
+        "walked down the aisle",
+        "walking down the aisle"
+      ]
+    },
+    {
+      "term": "the scene of a crime",
+      "ipa": "ðə siːn əv ə kraɪm",
+      "type": "collocation",
+      "translation": "место преступления",
+      "definition": "the place where a crime happened",
+      "example": "People stopped to film [the scene of a crime] instead of calling for help.",
+      "exampleRu": "Люди останавливались, чтобы снять место преступления, вместо того чтобы вызвать помощь.",
+      "collocations": [
+        "at the scene of a crime",
+        "crime scene",
+        "return to the scene of the crime"
+      ],
+      "pattern": "at the scene of a/the crime",
+      "trap": "'AT the scene', not 'on the scene of'. Short form: 'crime scene'.",
+      "wrong": [
+        "the place of a crime",
+        "the stage of a crime"
+      ],
+      "tags": [
+        "law",
+        "places"
+      ],
+      "accepted": [
+        "the scene of a crime",
+        "the scene of the crime",
+        "scene of a crime",
+        "crime scene"
+      ]
+    },
+    {
+      "term": "undermine",
+      "ipa": "ˌʌndəˈmaɪn",
+      "type": "word",
+      "translation": "подрывать, умалять",
+      "definition": "to make something weaker or less effective, often gradually",
+      "example": "Silly selfies at a memorial [undermine] the seriousness of the place.",
+      "exampleRu": "Глупые селфи у мемориала умаляют серьёзность этого места.",
+      "collocations": [
+        "undermine trust",
+        "undermine sb's confidence",
+        "undermine the seriousness of sth"
+      ],
+      "pattern": "undermine sth/sb",
+      "trap": "No preposition: 'undermine trust', not 'undermine to trust'. Stress at the end: un-der-MINE.",
+      "wrong": [
+        "underlie",
+        "undermean"
+      ],
+      "tags": [
+        "verbs",
+        "ethics"
+      ],
+      "accepted": [
+        "undermine",
+        "undermines",
+        "undermined",
+        "undermining"
+      ]
+    },
+    {
+      "term": "seriousness",
+      "ipa": "ˈsɪəriəsnəs",
+      "type": "word",
+      "translation": "серьёзность",
+      "definition": "the quality of being important, worrying or needing careful thought",
+      "example": "Tourists sometimes forget the [seriousness] of what happened there.",
+      "exampleRu": "Туристы иногда забывают о серьёзности того, что там произошло.",
+      "collocations": [
+        "the seriousness of the situation",
+        "with great seriousness",
+        "in all seriousness"
+      ],
+      "pattern": "the seriousness of sth",
+      "trap": "Noun of 'serious' + '-ness' (not 'seriosity').",
+      "wrong": [
+        "seriosity",
+        "seriousity"
+      ],
+      "tags": [
+        "nouns"
+      ]
+    },
+    {
+      "term": "cross an ethical line",
+      "ipa": "krɒs ən ˈeθɪkl laɪn",
+      "type": "idiom",
+      "translation": "переступить этическую черту",
+      "definition": "to do something that is morally wrong or unacceptable",
+      "example": "Paying children to pose sad for the camera [crosses an ethical line].",
+      "exampleRu": "Платить детям, чтобы они грустно позировали для камеры, — это переступить этическую черту.",
+      "collocations": [
+        "cross the line",
+        "cross a moral line",
+        "where to draw the line"
+      ],
+      "pattern": "cross a/the line",
+      "trap": "'Cross a line' (переступить), not 'step over a line' or 'pass the line'.",
+      "wrong": [
+        "step an ethical line",
+        "pass the ethical line"
+      ],
+      "tags": [
+        "ethics",
+        "idioms"
+      ],
+      "accepted": [
+        "cross an ethical line",
+        "crosses an ethical line",
+        "crossed an ethical line",
+        "crossing an ethical line",
+        "cross the line"
+      ]
+    },
+    {
+      "term": "get the urge to",
+      "ipa": "ɡet ði ɜːdʒ tə",
+      "type": "phrase",
+      "translation": "почувствовать сильное желание",
+      "definition": "to suddenly want to do something very much",
+      "example": "When I see a beautiful sunset, I always [get the urge to] grab my camera.",
+      "exampleRu": "Когда я вижу красивый закат, у меня всегда возникает сильное желание схватить камеру.",
+      "collocations": [
+        "get a sudden urge to",
+        "resist the urge to",
+        "feel the urge to"
+      ],
+      "pattern": "get/feel the urge to do sth",
+      "trap": "'The urge TO do sth', not 'the urge of doing'.",
+      "wrong": [
+        "get the urge of",
+        "have the urgent to"
+      ],
+      "tags": [
+        "feelings",
+        "phrases"
+      ],
+      "accepted": [
+        "get the urge to",
+        "gets the urge to",
+        "got the urge to",
+        "getting the urge to",
+        "feel the urge to"
+      ]
+    },
+    {
+      "term": "reception",
+      "ipa": "rɪˈsepʃn",
+      "type": "word",
+      "translation": "приём, реакция (людей)",
+      "definition": "the way people react to something or someone",
+      "example": "Her photos of the village got a mixed [reception] from the locals.",
+      "exampleRu": "Её фотографии деревни вызвали у местных неоднозначную реакцию.",
+      "collocations": [
+        "a warm reception",
+        "a mixed reception",
+        "a cool reception"
+      ],
+      "pattern": "get/receive a warm/mixed/cool reception",
+      "trap": "Here it means «реакция», not only «стойка регистрации» or «свадебный приём».",
+      "wrong": [
+        "receiving",
+        "recepting"
+      ],
+      "tags": [
+        "nouns",
+        "communication"
+      ]
+    },
+    {
+      "term": "at best … at worst",
+      "ipa": "ət best … ət wɜːst",
+      "type": "phrase",
+      "translation": "в лучшем случае ... в худшем случае",
+      "definition": "used to show the most positive and the most negative way to see something",
+      "example": "[At best] the photo is rude; at worst, it's cruel.",
+      "exampleRu": "В лучшем случае это фото грубое, в худшем — жестокое.",
+      "collocations": [
+        "at best useless, at worst dangerous",
+        "at the very best",
+        "at worst"
+      ],
+      "pattern": "at best + adjective, at worst + adjective",
+      "trap": "No 'the': 'at best', 'at worst' (not 'at the best… at the worst').",
+      "wrong": [
+        "in the best",
+        "on best"
+      ],
+      "tags": [
+        "linking",
+        "opinion"
+      ],
+      "accepted": [
+        "at best",
+        "at worst"
+      ]
+    },
+    {
+      "term": "odd",
+      "ipa": "ɒd",
+      "type": "word",
+      "translation": "странный, необычный",
+      "definition": "strange or unusual",
+      "example": "Some people find it [odd] when strangers want to take their photo.",
+      "exampleRu": "Некоторым кажется странным, когда незнакомцы хотят их сфотографировать.",
+      "collocations": [
+        "it's odd that…",
+        "an odd feeling",
+        "odd one out"
+      ],
+      "pattern": "it's odd that … · find sth odd",
+      "trap": "Also means 'not even' about numbers (odd numbers = нечётные).",
+      "wrong": [
+        "oddy",
+        "strangy"
+      ],
+      "tags": [
+        "adjectives",
+        "opinion"
+      ]
+    },
+    {
+      "term": "selfish",
+      "ipa": "ˈselfɪʃ",
+      "type": "word",
+      "translation": "эгоистичный",
+      "definition": "caring only about yourself, not about other people",
+      "example": "Blocking the view for everyone else to get the perfect selfie is [selfish].",
+      "exampleRu": "Загораживать вид всем остальным ради идеального селфи — эгоистично.",
+      "collocations": [
+        "a selfish act",
+        "selfish behaviour",
+        "incredibly selfish"
+      ],
+      "pattern": "be selfish (of sb to do sth)",
+      "trap": "«Эгоистичный» = 'selfish'; 'egoistic' exists but is rare and formal.",
+      "wrong": [
+        "egoistical",
+        "self-loving"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "privacy laws",
+      "ipa": "ˈprɪvəsi lɔːz",
+      "type": "collocation",
+      "translation": "законы о неприкосновенности частной жизни",
+      "definition": "laws that protect people's personal information and private life",
+      "example": "Under French [privacy laws], you can't publish someone's photo without consent.",
+      "exampleRu": "По французским законам о частной жизни нельзя публиковать чьё-то фото без согласия.",
+      "collocations": [
+        "strict privacy laws",
+        "break privacy laws",
+        "invasion of privacy"
+      ],
+      "pattern": "under … privacy laws",
+      "trap": "'UNDER the law' (по закону), not 'by the law'. British: /ˈprɪvəsi/, American: /ˈpraɪvəsi/.",
+      "wrong": [
+        "private laws",
+        "privateness laws"
+      ],
+      "tags": [
+        "law"
+      ],
+      "accepted": [
+        "privacy laws",
+        "privacy law"
+      ]
+    },
+    {
+      "term": "deprived",
+      "ipa": "dɪˈpraɪvd",
+      "type": "word",
+      "translation": "обездоленный, нуждающийся",
+      "definition": "without enough money, food, education or other basic things",
+      "example": "The project gives cameras to children from [deprived] areas.",
+      "exampleRu": "Проект дарит фотоаппараты детям из неблагополучных районов.",
+      "collocations": [
+        "deprived areas",
+        "socially deprived",
+        "be deprived of sth"
+      ],
+      "pattern": "a deprived area · be deprived of sth",
+      "trap": "'Deprived OF sth' = лишённый чего-то: 'deprived of sleep'.",
+      "wrong": [
+        "depraved",
+        "deprivated"
+      ],
+      "tags": [
+        "society",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "determined",
+      "ipa": "dɪˈtɜːmɪnd",
+      "type": "word",
+      "translation": "решительный, целеустремлённый",
+      "definition": "having decided to do something and not letting anything stop you",
+      "example": "She was [determined] to get a photo of the snow leopard.",
+      "exampleRu": "Она была полна решимости сфотографировать снежного барса.",
+      "collocations": [
+        "determined to do sth",
+        "a determined effort",
+        "more determined than ever"
+      ],
+      "pattern": "be determined to do sth",
+      "trap": "'Determined TO do sth', not 'determined for doing'. Positive, unlike 'stubborn'.",
+      "wrong": [
+        "determinate",
+        "decisioned"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "nosy",
+      "ipa": "ˈnəʊzi",
+      "type": "word",
+      "translation": "любопытный (сующий нос в чужие дела)",
+      "definition": "too interested in other people's private lives",
+      "example": "My [nosy] neighbour always asks who's in the photos I post.",
+      "exampleRu": "Моя любопытная соседка всегда спрашивает, кто на фото, которые я выкладываю.",
+      "collocations": [
+        "a nosy neighbour",
+        "don't be so nosy",
+        "nosy questions"
+      ],
+      "pattern": "a nosy + person",
+      "trap": "Negative (compare positive 'inquisitive', 'curious'). Also spelled 'nosey'.",
+      "wrong": [
+        "nosed",
+        "nosing"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ],
+      "accepted": [
+        "nosy",
+        "nosey"
+      ]
+    },
+    {
+      "term": "secretive",
+      "ipa": "ˈsiːkrətɪv",
+      "type": "word",
+      "translation": "скрытный",
+      "definition": "liking to hide your thoughts, feelings or plans from other people",
+      "example": "He's very [secretive] about where he takes his best shots.",
+      "exampleRu": "Он очень скрытен насчёт того, где делает лучшие кадры.",
+      "collocations": [
+        "secretive about sth",
+        "a secretive person",
+        "secretive behaviour"
+      ],
+      "pattern": "be secretive about sth",
+      "trap": "'Secretive ABOUT', not 'secretive of'. Stress: SEE-kre-tive.",
+      "wrong": [
+        "secretful",
+        "secreting"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "spontaneous",
+      "ipa": "spɒnˈteɪniəs",
+      "type": "word",
+      "translation": "спонтанный",
+      "definition": "happening or done naturally, without planning",
+      "example": "The best street photos are often [spontaneous].",
+      "exampleRu": "Лучшие уличные фото часто спонтанны.",
+      "collocations": [
+        "a spontaneous decision",
+        "spontaneous laughter",
+        "spontaneous trip"
+      ],
+      "pattern": "a spontaneous + noun",
+      "trap": "Spelling: spon-TA-ne-ous. Noun: 'spontaneity'.",
+      "wrong": [
+        "spontanic",
+        "spontaneus"
+      ],
+      "tags": [
+        "character",
+        "adjectives"
+      ]
+    },
+    {
+      "term": "unusual",
+      "ipa": "ʌnˈjuːʒuəl",
+      "type": "word",
+      "translation": "необычный",
+      "definition": "different from what is normal or expected",
+      "example": "It's not [unusual] for monks to refuse to be photographed.",
+      "exampleRu": "Нет ничего необычного в том, что монахи отказываются фотографироваться.",
+      "collocations": [
+        "it's not unusual (for sb) to…",
+        "an unusual request",
+        "highly unusual"
+      ],
+      "pattern": "it's (not) unusual (for sb) to do sth",
+      "trap": "Opposite of 'usual' is 'unusual', not 'non-usual' or 'unordinary'.",
+      "wrong": [
+        "non-usual",
+        "unordinary"
+      ],
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "term": "connotation",
+      "ipa": "ˌkɒnəˈteɪʃn",
+      "type": "word",
+      "translation": "коннотация, дополнительный оттенок значения",
+      "definition": "a feeling or idea that a word makes you think of, in addition to its main meaning",
+      "example": "'Nosy' has a negative [connotation], but 'inquisitive' is positive.",
+      "exampleRu": "У слова «nosy» негативная коннотация, а у «inquisitive» — позитивная.",
+      "collocations": [
+        "a negative connotation",
+        "positive connotations",
+        "have connotations of sth"
+      ],
+      "pattern": "have a positive/negative connotation",
+      "trap": "Not the same as 'denotation' (the basic meaning).",
+      "wrong": [
+        "connection",
+        "notation"
+      ],
+      "tags": [
+        "language",
+        "nouns"
+      ],
+      "accepted": [
+        "connotation",
+        "connotations"
+      ]
+    },
+    {
+      "term": "restrict",
+      "ipa": "rɪˈstrɪkt",
+      "type": "word",
+      "translation": "ограничивать",
+      "definition": "to limit the size, amount or range of something",
+      "example": "The park [restricts] drone use to certain areas.",
+      "exampleRu": "Парк ограничивает использование дронов определёнными зонами.",
+      "collocations": [
+        "restrict access",
+        "restrict sth to sth",
+        "strictly restricted"
+      ],
+      "pattern": "restrict sth (to sth)",
+      "trap": "'Restrict sth TO', not 'restrict by'. Noun: 'restriction'.",
+      "wrong": [
+        "limitate",
+        "restrain to"
+      ],
+      "tags": [
+        "rules",
+        "verbs"
+      ],
+      "accepted": [
+        "restrict",
+        "restricts",
+        "restricted",
+        "restricting"
+      ]
+    },
+    {
+      "term": "prohibit",
+      "ipa": "prəˈhɪbɪt",
+      "type": "word",
+      "translation": "запрещать",
+      "definition": "to officially stop something by law or a rule",
+      "example": "The temple [prohibits] photography inside the main hall.",
+      "exampleRu": "Храм запрещает фотосъёмку в главном зале.",
+      "collocations": [
+        "prohibit sb from doing sth",
+        "strictly prohibited",
+        "prohibited items"
+      ],
+      "pattern": "prohibit sth · prohibit sb from doing sth",
+      "trap": "'Prohibit sb FROM doing', not 'prohibit sb to do' (that's 'forbid sb to do').",
+      "wrong": [
+        "prohibit to",
+        "prohibitate"
+      ],
+      "tags": [
+        "rules",
+        "verbs"
+      ],
+      "accepted": [
+        "prohibit",
+        "prohibits",
+        "prohibited",
+        "prohibiting"
+      ]
+    },
+    {
+      "term": "eliminate",
+      "ipa": "ɪˈlɪmɪneɪt",
+      "type": "word",
+      "translation": "устранять, исключать",
+      "definition": "to remove something completely",
+      "example": "Clear signs can [eliminate] confusion about where photos are allowed.",
+      "exampleRu": "Понятные таблички могут устранить путаницу с тем, где можно фотографировать.",
+      "collocations": [
+        "eliminate the risk",
+        "eliminate the need for sth",
+        "be eliminated from a competition"
+      ],
+      "pattern": "eliminate sth (from sth)",
+      "trap": "Stronger than 'reduce': 'eliminate' = remove completely. Also: 'be eliminated' = выбыть (in sport).",
+      "wrong": [
+        "eliminate from of",
+        "illuminate"
+      ],
+      "tags": [
+        "rules",
+        "verbs"
+      ],
+      "accepted": [
+        "eliminate",
+        "eliminates",
+        "eliminated",
+        "eliminating"
+      ]
+    },
+    {
+      "term": "implement",
+      "ipa": "ˈɪmplɪment",
+      "type": "word",
+      "translation": "внедрять, осуществлять",
+      "definition": "to start using a plan, system or law",
+      "example": "The city plans to [implement] new rules for street photographers.",
+      "exampleRu": "Город планирует ввести новые правила для уличных фотографов.",
+      "collocations": [
+        "implement a plan",
+        "implement changes",
+        "fully implemented"
+      ],
+      "pattern": "implement a plan/policy/rule",
+      "trap": "Verb stress: IM-pli-ment (the last vowel is /e/). Noun: 'implementation'.",
+      "wrong": [
+        "implementate",
+        "realise"
+      ],
+      "tags": [
+        "rules",
+        "verbs"
+      ],
+      "accepted": [
+        "implement",
+        "implements",
+        "implemented",
+        "implementing"
+      ]
+    },
+    {
+      "term": "impose",
+      "ipa": "ɪmˈpəʊz",
+      "type": "word",
+      "translation": "вводить, навязывать (правило)",
+      "definition": "to officially introduce a rule, tax or punishment that people must accept",
+      "example": "Some countries [impose] heavy fines for flying drones without a licence.",
+      "exampleRu": "Некоторые страны вводят крупные штрафы за полёты дронов без лицензии.",
+      "collocations": [
+        "impose a ban on sth",
+        "impose fines",
+        "impose restrictions on sb"
+      ],
+      "pattern": "impose sth on sb/sth",
+      "trap": "'Impose sth ON sb', not 'impose to sb'. Also 'impose your opinion on others' = навязывать.",
+      "wrong": [
+        "impose to",
+        "oppose"
+      ],
+      "tags": [
+        "rules",
+        "verbs"
+      ],
+      "accepted": [
+        "impose",
+        "imposes",
+        "imposed",
+        "imposing"
+      ]
+    },
+    {
+      "term": "regulate",
+      "ipa": "ˈreɡjuleɪt",
+      "type": "word",
+      "translation": "регулировать, контролировать",
+      "definition": "to control something with rules",
+      "example": "New laws [regulate] how drones can be used near airports.",
+      "exampleRu": "Новые законы регулируют, как можно использовать дроны вблизи аэропортов.",
+      "collocations": [
+        "strictly regulate",
+        "regulate the use of sth",
+        "heavily regulated"
+      ],
+      "pattern": "regulate sth",
+      "trap": "No preposition: 'regulate sth', not 'regulate with sth'. Noun: 'regulation'.",
+      "wrong": [
+        "regulize",
+        "regularise"
+      ],
+      "tags": [
+        "rules",
+        "verbs"
+      ],
+      "accepted": [
+        "regulate",
+        "regulates",
+        "regulated",
+        "regulating"
+      ]
+    },
+    {
+      "term": "deter",
+      "ipa": "dɪˈtɜː",
+      "type": "word",
+      "translation": "удерживать, отпугивать (от чего-то)",
+      "definition": "to make someone decide not to do something",
+      "example": "High fines [deter] most tourists from climbing the monument for selfies.",
+      "exampleRu": "Высокие штрафы удерживают большинство туристов от того, чтобы залезать на памятник ради селфи.",
+      "collocations": [
+        "deter sb from doing sth",
+        "deter crime",
+        "act as a deterrent"
+      ],
+      "pattern": "deter sb from doing sth",
+      "trap": "'Deter sb FROM doing', not 'deter sb to do'. Double 'r' in past: 'deterred'.",
+      "wrong": [
+        "deter to",
+        "detract"
+      ],
+      "tags": [
+        "rules",
+        "verbs"
+      ],
+      "accepted": [
+        "deter",
+        "deters",
+        "deterred",
+        "deterring"
+      ]
+    },
+    {
+      "term": "abolish",
+      "ipa": "əˈbɒlɪʃ",
+      "type": "word",
+      "translation": "отменять, упразднять",
+      "definition": "to officially end a law, system or practice",
+      "example": "The museum [abolished] its no-photo rule last year.",
+      "exampleRu": "В прошлом году музей отменил правило о запрете фотосъёмки.",
+      "collocations": [
+        "abolish a law",
+        "abolish the death penalty",
+        "abolish fees"
+      ],
+      "pattern": "abolish sth",
+      "trap": "For laws and systems: 'abolish'. For a meeting or plan use 'cancel'.",
+      "wrong": [
+        "cancel out",
+        "abolute"
+      ],
+      "tags": [
+        "rules",
+        "verbs"
+      ],
+      "accepted": [
+        "abolish",
+        "abolishes",
+        "abolished",
+        "abolishing"
+      ]
+    },
+    {
+      "term": "proposal",
+      "ipa": "prəˈpəʊzl",
+      "type": "word",
+      "translation": "предложение (проект)",
+      "definition": "a formal plan or suggestion",
+      "example": "The council rejected a [proposal] to ban photography on the bridge.",
+      "exampleRu": "Совет отклонил предложение запретить фотосъёмку на мосту.",
+      "collocations": [
+        "put forward a proposal",
+        "reject a proposal",
+        "a proposal to do sth"
+      ],
+      "pattern": "a proposal to do sth / for sth",
+      "trap": "A plan = 'proposal'; a grammar «предложение» = 'sentence'; a marriage proposal = предложение руки и сердца.",
+      "wrong": [
+        "offer",
+        "sentence"
+      ],
+      "tags": [
+        "rules",
+        "nouns"
+      ],
+      "accepted": [
+        "proposal",
+        "proposals"
+      ]
+    },
+    {
+      "term": "panellist",
+      "ipa": "ˈpænəlɪst",
+      "type": "word",
+      "translation": "участник дискуссии (панели)",
+      "definition": "a person who is one of a group of experts discussing a topic in public",
+      "example": "One [panellist] argued that tourists should never photograph children.",
+      "exampleRu": "Один из участников дискуссии утверждал, что туристы никогда не должны фотографировать детей.",
+      "collocations": [
+        "guest panellist",
+        "panellists on the show",
+        "a panel discussion"
+      ],
+      "pattern": "a panellist on a show/discussion",
+      "trap": "British spelling 'panellist' (double l); American 'panelist'.",
+      "wrong": [
+        "paneller",
+        "panelman"
+      ],
+      "tags": [
+        "communication",
+        "nouns"
+      ],
+      "accepted": [
+        "panellist",
+        "panellists",
+        "panelist",
+        "panelists"
+      ]
+    },
+    {
+      "term": "connected speech",
+      "ipa": "kəˈnektɪd spiːtʃ",
+      "type": "collocation",
+      "translation": "слитная речь",
+      "definition": "the way words join together when people speak naturally and quickly",
+      "example": "In [connected speech], 'want to' often sounds like 'wanna'.",
+      "exampleRu": "В слитной речи «want to» часто звучит как «wanna».",
+      "collocations": [
+        "features of connected speech",
+        "understand connected speech",
+        "natural connected speech"
+      ],
+      "pattern": "in connected speech",
+      "trap": "'IN connected speech'. Not 'linked talk' or 'joined speech'.",
+      "wrong": [
+        "joined speech",
+        "linked talk"
+      ],
+      "tags": [
+        "language",
+        "pronunciation"
+      ]
+    },
+    {
+      "term": "omitted",
+      "ipa": "əˈmɪtɪd",
+      "type": "word",
+      "translation": "опущенный, выпавший (звук)",
+      "definition": "left out; not said or included",
+      "example": "In 'next door', the /t/ sound is often [omitted].",
+      "exampleRu": "В «next door» звук /t/ часто выпадает.",
+      "collocations": [
+        "be omitted from sth",
+        "omitted sounds",
+        "omit a word"
+      ],
+      "pattern": "be omitted (from sth)",
+      "trap": "Double 't': omit → omitted, omitting. Noun: 'omission'.",
+      "wrong": [
+        "omited",
+        "emitted"
+      ],
+      "tags": [
+        "language",
+        "pronunciation"
+      ],
+      "accepted": [
+        "omitted",
+        "omit",
+        "omits",
+        "omitting"
+      ]
+    },
+    {
+      "term": "Should you …",
+      "ipa": "ʃʊd juː …",
+      "type": "phrase",
+      "translation": "Если вы это сделаете, ... (should = условие, формально)",
+      "definition": "a formal way to say 'if you …' at the start of a sentence (inverted conditional)",
+      "example": "[Should you] wish to take photos, please ask the guide first.",
+      "exampleRu": "Если вы захотите фотографировать, пожалуйста, сначала спросите гида.",
+      "collocations": [
+        "Should you need any help, …",
+        "Should you have any questions, …",
+        "Should anything go wrong, …"
+      ],
+      "pattern": "Should + subject + infinitive, … (= If + subject + present)",
+      "trap": "No 'if' with this word order: 'Should you need help', not 'If should you need' or 'Should you will need'.",
+      "wrong": [
+        "If should you",
+        "Would you"
+      ],
+      "tags": [
+        "grammar",
+        "conditionals"
+      ],
+      "accepted": [
+        "should you"
+      ]
+    },
+    {
+      "term": "should never have been taken",
+      "ipa": "ʃʊd ˈnevə həv biːn ˈteɪkən",
+      "type": "phrase",
+      "translation": "не следовало вообще делать (критика прошлого)",
+      "definition": "criticises something done in the past: it was a mistake to take it",
+      "example": "Everyone agreed that the photo of the crying woman [should never have been taken].",
+      "exampleRu": "Все согласились, что фото плачущей женщины вообще не следовало делать.",
+      "collocations": [
+        "should never have been published",
+        "should have been asked",
+        "shouldn't have done it"
+      ],
+      "pattern": "should (never) have been + past participle (passive past criticism)",
+      "trap": "Past criticism = 'should have + past participle': 'should never have been taken', not 'should never be taken' (that's a general rule).",
+      "wrong": [
+        "should never be taken",
+        "must never have taken"
+      ],
+      "tags": [
+        "grammar",
+        "modals"
+      ],
+      "accepted": [
+        "should never have been taken"
+      ]
+    },
+    {
+      "term": "Should I be taking this photo?",
+      "ipa": "ʃʊd aɪ bi ˈteɪkɪŋ ðɪs ˈfəʊtəʊ",
+      "type": "phrase",
+      "translation": "Стоит ли мне делать это фото?",
+      "definition": "a question you ask yourself to check if what you are doing now is right",
+      "example": "Before you press the button, ask yourself: [Should I be taking this photo]?",
+      "exampleRu": "Прежде чем нажать кнопку, спросите себя: стоит ли мне делать это фото?",
+      "collocations": [
+        "Should I be doing this?",
+        "Should we be here?",
+        "Should you be eating that?"
+      ],
+      "pattern": "Should + subject + be + -ing? (is it right to do this now?)",
+      "trap": "'Should I be taking' (right now, in progress), not 'Should I take' (a general decision) or 'Must I be taking'.",
+      "wrong": [
+        "Must I be taking this photo",
+        "Should I to take this photo"
+      ],
+      "tags": [
+        "grammar",
+        "modals"
+      ],
+      "accepted": [
+        "should I be taking this photo",
+        "should I be taking"
+      ]
+    },
+    {
+      "term": "should stop",
+      "ipa": "ʃʊd stɒp",
+      "type": "phrase",
+      "translation": "должно помешать (вероятность)",
+      "definition": "'should' for something that is expected or probable: it will probably stop",
+      "example": "The new fence [should stop] tourists from climbing onto the rocks.",
+      "exampleRu": "Новый забор должен помешать туристам забираться на скалы.",
+      "collocations": [
+        "should stop sb from doing sth",
+        "should help",
+        "should be fine"
+      ],
+      "pattern": "should + infinitive (= it will probably …)",
+      "trap": "Here 'should' means probability, not advice: 'This should stop them' = это, вероятно, их остановит.",
+      "wrong": [
+        "must stopping",
+        "should to stop"
+      ],
+      "tags": [
+        "grammar",
+        "modals"
+      ],
+      "accepted": [
+        "should stop"
+      ]
+    }
+  ]
+}
