@@ -101,7 +101,7 @@ begin
   if pairs <> people
      or exists (select 1 from public.santa_people p where not exists (select 1 from public.santa_pairs s where s.giver = p.name)) then
     -- No circle yet (or the list changed): make a new one.
-    delete from public.santa_pairs;
+    delete from public.santa_pairs where true;  -- "where true": Supabase refuses a DELETE without WHERE from the API
     with circle as (
       select name, row_number() over (order by random()) as pos, count(*) over () as n
       from public.santa_people
@@ -141,7 +141,7 @@ begin
     raise exception 'Only the admin can start the draw again.' using errcode = '42501';
   end if;
   perform pg_advisory_xact_lock(hashtext('secret-santa'));
-  delete from public.santa_pairs;
+  delete from public.santa_pairs where true;  -- "where true": Supabase refuses a DELETE without WHERE from the API
 end;
 $$;
 
