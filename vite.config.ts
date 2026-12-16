@@ -36,6 +36,12 @@ function csp(): Plugin {
 export default defineConfig({
   base: './',
   plugins: [react(), csp()],
+  // Two pages: the vocabulary app and the family Secret Santa draw (/santa/).
+  build: {
+    rollupOptions: {
+      input: { main: 'index.html', santa: 'santa/index.html' },
+    },
+  },
   test: {
     environment: 'node',
   },

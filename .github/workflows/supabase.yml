@@ -48,6 +48,14 @@ jobs:
           echo "HTTP $code"
           if [ "$code" -ge 300 ]; then cat /tmp/out.json; exit 1; fi
 
+      - name: Set up the Secret Santa draw
+        run: |
+          jq -n --rawfile q supabase/santa.sql '{query: $q}' > /tmp/query.json
+          code=$(curl -sS -o /tmp/out.json -w '%{http_code}' -X POST "https://api.supabase.com/v1/projects/$REF/database/query" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H 'Content-Type: application/json' --data @/tmp/query.json)
+          echo "HTTP $code"
+          if [ "$code" -ge 300 ]; then cat /tmp/out.json; exit 1; fi
+
       - name: Close public sign-up
         run: |
           body=$(jq -n --arg site "$SITE_URL" '{disable_signup: true, site_url: $site, uri_allow_list: $site}')

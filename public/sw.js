@@ -43,6 +43,9 @@ self.addEventListener('fetch', (event) => {
   }
   if (url.origin !== self.location.origin) return;
 
+  // The Secret Santa page (/santa/) is not part of the app: leave it to the network.
+  if (url.pathname.includes('/santa/')) return;
+
   // Pages: network first, fall back to the cached app after 3 s or offline.
   if (request.mode === 'navigate') {
     event.respondWith(
