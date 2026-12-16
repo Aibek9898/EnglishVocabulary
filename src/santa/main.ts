@@ -84,13 +84,14 @@ function header(): HTMLElement {
   );
 }
 
-function errorBox(text: string, retry?: () => void): HTMLElement {
+function errorBox(text: string, retry?: () => void, detail?: string): HTMLElement {
   return h(
     'section',
     { class: 'card center' },
     h('p', { class: 'big', textContent: '❄️ Что-то пошло не так' }),
     h('p', { class: 'muted', textContent: text }),
     retry ? h('button', { class: 'btn', textContent: 'Попробовать ещё раз', onclick: retry }) : null,
+    detail ? h('p', { class: 'muted small', textContent: `Подробности: ${detail}` }) : null,
   );
 }
 
@@ -213,7 +214,7 @@ async function reveal(name: string): Promise<void> {
   // Ask the database while the names spin.
   const asking = draw(name).then(
     (r) => ({ ok: true as const, r }),
-    () => ({ ok: false as const }),
+    (e: unknown) => ({ ok: false as const, why: e instanceof Error ? e.message : String((e as { message?: unknown })?.message ?? e) }),
   );
   if (!already) {
     let i = 0;
@@ -226,7 +227,10 @@ async function reveal(name: string): Promise<void> {
   const res = await asking;
 
   if (!res.ok) {
-    show(header(), errorBox('Не получилось связаться с базой. Проверь интернет и попробуй ещё раз.', () => reveal(name)));
+    show(
+      header(),
+      errorBox('Не получилось связаться с базой. Проверь интернет и попробуй ещё раз.', () => reveal(name), res.why),
+    );
     return;
   }
   if (res.r.status === 'unknown') {
